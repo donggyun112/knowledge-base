@@ -3,7 +3,7 @@ title: 기술 레이더 언어와 프레임워크
 type: radar-quadrant
 radar_quadrant: Languages and frameworks
 tags: [technology-radar]
-researched: 2026-11-28
+researched: 2026-11-29
 ---
 
 # 언어와 프레임워크
@@ -21,6 +21,15 @@ researched: 2026-11-28
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [Responses Tool Runner](../에이전트-스킬/responses-tool-runner-stream-dispatch)
+
+완성된 호출 항목, 전체 응답 검증, 실제 효과의 차이.
+
+- **수집일**: 2026-11-29 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 공개 1차 자료 정적 검토. 실행은 하지 않음
+- **다음 질문**: 스트림이 마지막에 실패하면 이미 실행한 호출과 대기 중인 호출을 어떻게 구분할 것인가?
 
 ### [Pydantic AI Harness](../에이전트-스킬/pydantic-harness-instruction-authority)
 

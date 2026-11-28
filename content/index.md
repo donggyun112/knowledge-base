@@ -130,6 +130,7 @@ AI 기술 조사와 직접 수행한 연구를 주제별로 모았습니다.
 
 에이전트 런타임, 도구 실행, 스킬과 개발 워크플로.
 
+- [[에이전트-스킬/responses-tool-runner-stream-dispatch|Responses Tool Runner — 완성된 호출을 언제 실행할 것인가]]
 - [[에이전트-스킬/pydantic-harness-instruction-authority|Pydantic AI Harness — 지시문을 어디에 싣는가]]
 - [[에이전트-스킬/langgraph-live-tool-events|LangGraph tools 스트림 — 도구가 끝나기 전에 진행 이벤트를 받기]]
 - [[에이전트-스킬/glove-foundry-three-assistants|Glove Foundry 세 가지 보조 에이전트 — 대화, 위임, 실행 경계]]
@@ -190,6 +191,7 @@ AI 기술 조사와 직접 수행한 연구를 주제별로 모았습니다.
 
 모델 구조, 로컬 추론, 서빙과 격리·운영 사례.
 
+- [[LLM-추론-인프라/sandbox-persistence-boundaries|샌드박스 상태 복구 — 디스크·메모리·외부 효과의 경계]]
 - [[LLM-추론-인프라/toss-snap-selective-routing|토스 SNAP — 소형 모델이 맡을 요청을 검증으로 고르기]]
 - [[LLM-추론-인프라/openrouter-management-key-scopes|OpenRouter 관리 키 — 접근 범위와 쓰기 권한은 다른 축이다]]
 - [[LLM-추론-인프라/gvisor-security-boundaries|gVisor — 커널 격리와 데이터 접근 정책의 경계]]
@@ -216,6 +218,7 @@ AI 기술 조사와 직접 수행한 연구를 주제별로 모았습니다.
 
 메모리·스킬 진화, 신뢰성, 평가 방법과 연구 관점.
 
+- [[논문-아티클/permem-bench-retention-retrieval-qa|PerMem-Bench v2 — 보존·검색·답변 실패를 나눠 보기]]
 - [[논문-아티클/agent-eval-outcomes-and-trials|에이전트 평가 설계 — 완료 주장·상태 변화·반복 신뢰성]]
 - [[논문-아티클/miroir-agent-evaluation|Miroir — 상태 리셋과 실제 결과 채점]]
 - [[논문-아티클/paretosaddler|ParetoSaddler — 품질과 비용을 함께 보는 하네스 최적화]]

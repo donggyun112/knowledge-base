@@ -3,7 +3,7 @@ title: 기술 레이더 기법
 type: radar-quadrant
 radar_quadrant: Techniques
 tags: [technology-radar]
-researched: 2026-11-27
+researched: 2026-11-29
 ---
 
 # 기법
@@ -21,6 +21,15 @@ researched: 2026-11-27
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [PerMem-Bench v2](../논문-아티클/permem-bench-retention-retrieval-qa)
+
+같은 사실과 체크포인트로 보존·검색·답변을 나누는 평가.
+
+- **수집일**: 2026-11-29 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 공개 1차 자료 정적 검토. 실행은 하지 않음
+- **다음 질문**: 답변 실패가 저장 누락인지, 검색 실패인지, 생성 실패인지 어떻게 구분할 것인가?
 
 ### [NAVER Care AI](../RAG-검색-문서/naver-care-ai-current-evidence)
 

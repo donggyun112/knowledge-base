@@ -3,7 +3,7 @@ title: 기술 레이더 플랫폼
 type: radar-quadrant
 radar_quadrant: Platforms
 tags: [technology-radar]
-researched: 2026-11-20
+researched: 2026-11-29
 ---
 
 # 플랫폼
@@ -21,6 +21,15 @@ researched: 2026-11-20
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [샌드박스 상태 복구](../LLM-추론-인프라/sandbox-persistence-boundaries)
+
+디스크 스냅샷, 메모리 재개와 템플릿의 보존 범위.
+
+- **수집일**: 2026-11-29 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 공개 1차 자료 정적 검토. 실행은 하지 않음
+- **다음 질문**: 작업을 이어갈 때 파일·실행 중 프로세스·외부 변경 중 무엇이 실제로 복구되는가?
 
 ### [OpenRouter 관리 키](../LLM-추론-인프라/openrouter-management-key-scopes)
 
