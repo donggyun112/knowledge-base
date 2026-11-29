@@ -3,7 +3,7 @@ title: 기술 레이더 기법
 type: radar-quadrant
 radar_quadrant: Techniques
 tags: [technology-radar]
-researched: 2026-11-29
+researched: 2026-11-30
 ---
 
 # 기법
@@ -21,6 +21,15 @@ researched: 2026-11-29
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [heard-bench 이중언어 검색](../논문-아티클/heard-bench-paired-evidence-recall)
+
+같은 영어 기록에서 영어·한국어 질문의 상위 5개 근거 검색 비교.
+
+- **수집일**: 2026-11-30 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 공개 결과와 정답 근거 ID 재집계. 모델과 검색기는 새로 실행하지 않음
+- **다음 질문**: 답변 채점과 분리했을 때 질문 언어에 따라 어떤 근거가 빠지는가?
 
 ### [PerMem-Bench v2](../논문-아티클/permem-bench-retention-retrieval-qa)
 

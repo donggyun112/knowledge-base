@@ -3,7 +3,7 @@ title: 기술 레이더 언어와 프레임워크
 type: radar-quadrant
 radar_quadrant: Languages and frameworks
 tags: [technology-radar]
-researched: 2026-11-29
+researched: 2026-11-30
 ---
 
 # 언어와 프레임워크
@@ -21,6 +21,15 @@ researched: 2026-11-29
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [LangGraph 메시지 ID](../에이전트-스킬/langgraph-message-id-replay)
+
+실시간 갱신, 저장된 쓰기, 복구된 상태에서 메시지 ID 유지.
+
+- **수집일**: 2026-11-30 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 병합 PR과 회귀 테스트 코드 검토. 재실행하지 않음
+- **다음 질문**: 중단 후 재개해도 화면이 같은 메시지를 새 항목으로 추가하지 않는가?
 
 ### [Responses Tool Runner](../에이전트-스킬/responses-tool-runner-stream-dispatch)
 

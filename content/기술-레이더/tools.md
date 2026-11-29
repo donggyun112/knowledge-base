@@ -3,7 +3,7 @@ title: 기술 레이더 도구
 type: radar-quadrant
 radar_quadrant: Tools
 tags: [technology-radar]
-researched: 2026-11-28
+researched: 2026-11-30
 ---
 
 # 도구
@@ -21,6 +21,15 @@ researched: 2026-11-28
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [AutoRAG 파싱본 검색](../RAG-검색-문서/autorag-parsed-mirror-evidence)
+
+정확한 식별자 검색을 원본 페이지·섹션과 연결하고 후속 범위를 읽기.
+
+- **수집일**: 2026-11-30 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 공개 릴리스, PR 및 공개 이슈 검토. 벤치마크를 재실행하지 않음
+- **다음 질문**: 식별자를 찾은 뒤 같은 버전의 원문에서 끊긴 근거까지 확인할 수 있는가?
 
 ### [OpenSearch 하이브리드 필터](../RAG-검색-문서/opensearch-hybrid-fusion-filter-window)
 

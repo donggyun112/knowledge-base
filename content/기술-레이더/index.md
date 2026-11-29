@@ -2,7 +2,7 @@
 title: 기술 레이더
 type: radar
 tags: [technology-radar]
-researched: 2026-11-29
+researched: 2026-11-30
 ---
 
 # 기술 레이더
@@ -17,6 +17,9 @@ researched: 2026-11-29
 
 | 수집일 | 자료 | 살펴볼 점 |
 | --- | --- | --- |
+| 2026-11-30 | [LangGraph 메시지 ID](../에이전트-스킬/langgraph-message-id-replay) | 실시간 갱신, 저장된 쓰기, 복구된 상태에서 메시지 ID 유지 |
+| 2026-11-30 | [heard-bench 이중언어 검색](../논문-아티클/heard-bench-paired-evidence-recall) | 같은 영어 기록에서 영어·한국어 질문의 상위 5개 근거 검색 비교 |
+| 2026-11-30 | [AutoRAG 파싱본 검색](../RAG-검색-문서/autorag-parsed-mirror-evidence) | 정확한 식별자 검색을 원본 페이지·섹션과 연결하고 후속 범위를 읽기 |
 | 2026-11-29 | [Responses Tool Runner](../에이전트-스킬/responses-tool-runner-stream-dispatch) | 완성된 호출 항목, 전체 응답 검증, 실제 효과의 차이 |
 | 2026-11-29 | [PerMem-Bench v2](../논문-아티클/permem-bench-retention-retrieval-qa) | 같은 사실과 체크포인트로 보존·검색·답변을 나누는 평가 |
 | 2026-11-29 | [샌드박스 상태 복구](../LLM-추론-인프라/sandbox-persistence-boundaries) | 디스크 스냅샷, 메모리 재개와 템플릿의 보존 범위 |
@@ -63,10 +66,10 @@ researched: 2026-11-29
 
 | 영역 | 다루는 질문 | 현재 등록 |
 | --- | --- | --- |
-| [기법](techniques) | 어떤 평가·설계·복구 방식을 쓸 것인가? | PerMem-Bench v2, NAVER Care AI, Nod 요청–작업 연결, Safe Personal RSI, 토스 SNAP, Dify 도구 호출 ID, MCP Skills, 한국어 표 OCR, 큰 표의 QA, 실행 중 지시 변경, OpticalRAG, MCP Tasks, 에이전트 평가 설계, 재시도 예산과 지터, A2A 작업 수명주기, Context as Infrastructure, ParetoSaddler, 멱등 API 재시도, MCP 보안 경계, Decision Gate, 임베딩 모델 병합 |
+| [기법](techniques) | 어떤 평가·설계·복구 방식을 쓸 것인가? | heard-bench 이중언어 검색, PerMem-Bench v2, NAVER Care AI, Nod 요청–작업 연결, Safe Personal RSI, 토스 SNAP, Dify 도구 호출 ID, MCP Skills, 한국어 표 OCR, 큰 표의 QA, 실행 중 지시 변경, OpticalRAG, MCP Tasks, 에이전트 평가 설계, 재시도 예산과 지터, A2A 작업 수명주기, Context as Infrastructure, ParetoSaddler, 멱등 API 재시도, MCP 보안 경계, Decision Gate, 임베딩 모델 병합 |
 | [플랫폼](platforms) | 어떤 실행·격리·배포 환경을 쓸 것인가? | 샌드박스 상태 복구, OpenRouter 관리 키, gVisor 보안 경계, 샌드박스의 파일과 네트워크 경계 |
-| [도구](tools) | 어떤 개발·평가·운영 도구를 쓸 것인가? | OpenSearch 하이브리드 필터, Docling PDF 페이지 무결성, Miroir, pgvector 필터 검색, LLM Architecture Gallery, DSH Superagent, stack-diagram, Agent Desktop, Lightpanda |
-| [언어와 프레임워크](languages-frameworks) | 어떤 언어·SDK·런타임을 쓸 것인가? | Responses Tool Runner, Pydantic AI Harness, LangGraph tools 스트림, Univer Worktree와 Compare, A2A Python 클러스터, txtai, LangGraph의 실행 상태와 장기 메모리 |
+| [도구](tools) | 어떤 개발·평가·운영 도구를 쓸 것인가? | AutoRAG 파싱본 검색, OpenSearch 하이브리드 필터, Docling PDF 페이지 무결성, Miroir, pgvector 필터 검색, LLM Architecture Gallery, DSH Superagent, stack-diagram, Agent Desktop, Lightpanda |
+| [언어와 프레임워크](languages-frameworks) | 어떤 언어·SDK·런타임을 쓸 것인가? | LangGraph 메시지 ID, Responses Tool Runner, Pydantic AI Harness, LangGraph tools 스트림, Univer Worktree와 Compare, A2A Python 클러스터, txtai, LangGraph의 실행 상태와 장기 메모리 |
 
 빈 영역은 검토할 자료가 생기면 채운다. 기존 자료를 읽거나 채택한 것으로 추정해 일괄 등록하지 않는다.
 
@@ -88,6 +91,9 @@ researched: 2026-11-29
 
 | 자료 | 영역 | 읽기 상태 | 다음 질문 |
 | --- | --- | --- | --- |
+| [LangGraph 메시지 ID](../에이전트-스킬/langgraph-message-id-replay) | 언어와 프레임워크 | 읽기 전 | 중단 후 재개해도 화면이 같은 메시지를 새 항목으로 추가하지 않는가? |
+| [heard-bench 이중언어 검색](../논문-아티클/heard-bench-paired-evidence-recall) | 기법 | 읽기 전 | 답변 채점과 분리했을 때 질문 언어에 따라 어떤 근거가 빠지는가? |
+| [AutoRAG 파싱본 검색](../RAG-검색-문서/autorag-parsed-mirror-evidence) | 도구 | 읽기 전 | 식별자를 찾은 뒤 같은 버전의 원문에서 끊긴 근거까지 확인할 수 있는가? |
 | [Responses Tool Runner](../에이전트-스킬/responses-tool-runner-stream-dispatch) | 언어와 프레임워크 | 읽기 전 | 스트림이 마지막에 실패하면 이미 실행한 호출과 대기 중인 호출을 어떻게 구분할 것인가? |
 | [PerMem-Bench v2](../논문-아티클/permem-bench-retention-retrieval-qa) | 기법 | 읽기 전 | 답변 실패가 저장 누락인지, 검색 실패인지, 생성 실패인지 어떻게 구분할 것인가? |
 | [샌드박스 상태 복구](../LLM-추론-인프라/sandbox-persistence-boundaries) | 플랫폼 | 읽기 전 | 작업을 이어갈 때 파일·실행 중 프로세스·외부 변경 중 무엇이 실제로 복구되는가? |
@@ -135,6 +141,12 @@ researched: 2026-11-29
 구체적 위험이나 요구 충돌 때문에 신규 적용을 보류하는 선택. 현재 등록된 항목은 없다.
 
 ## 결정 이력
+
+- **2026-11-30**: LangGraph 메시지 ID 항목을 Languages and frameworks / Assess에 등록했다. 병합 PR과 회귀 테스트 코드 검토. 재실행하지 않음. 읽기 상태는 읽기 전이다.
+
+- **2026-11-30**: heard-bench 이중언어 검색 항목을 Techniques / Assess에 등록했다. 공개 결과와 정답 근거 ID 재집계. 모델과 검색기는 새로 실행하지 않음. 읽기 상태는 읽기 전이다.
+
+- **2026-11-30**: AutoRAG 파싱본 검색 항목을 Tools / Assess에 등록했다. 공개 릴리스, PR 및 공개 이슈 검토. 벤치마크를 재실행하지 않음. 읽기 상태는 읽기 전이다.
 
 - **2026-11-29**: Responses Tool Runner 항목을 Languages and frameworks / Assess에 등록했다. 공개 1차 자료 정적 검토이며 실행 실험은 하지 않았다. 읽기 상태는 읽기 전이다.
 

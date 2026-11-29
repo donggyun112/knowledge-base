@@ -99,6 +99,7 @@ AI 기술 조사와 직접 수행한 연구를 주제별로 모았습니다.
 
 희소·벡터·그래프 검색, 문서 색인과 파싱, 검색 품질 평가.
 
+- [[RAG-검색-문서/autorag-parsed-mirror-evidence|AutoRAG 파싱본 검색: 코드를 찾고 원문으로 돌아가기]]
 - [[RAG-검색-문서/opensearch-hybrid-fusion-filter-window|OpenSearch 하이브리드 검색 — 필터 위치가 후보를 바꾼다]]
 - [[RAG-검색-문서/docling-pdf-source-page-integrity|Docling PDF — 페이지 누락과 인용 위치 오류 구분하기]]
 - [[RAG-검색-문서/naver-care-ai-current-evidence|NAVER Care AI — 과거 장애는 후보, 현재 상태는 판정 근거]]
@@ -130,6 +131,7 @@ AI 기술 조사와 직접 수행한 연구를 주제별로 모았습니다.
 
 에이전트 런타임, 도구 실행, 스킬과 개발 워크플로.
 
+- [[에이전트-스킬/langgraph-message-id-replay|LangGraph 메시지 ID: 저장할 때 한 번 정하기]]
 - [[에이전트-스킬/responses-tool-runner-stream-dispatch|Responses Tool Runner — 완성된 호출을 언제 실행할 것인가]]
 - [[에이전트-스킬/pydantic-harness-instruction-authority|Pydantic AI Harness — 지시문을 어디에 싣는가]]
 - [[에이전트-스킬/langgraph-live-tool-events|LangGraph tools 스트림 — 도구가 끝나기 전에 진행 이벤트를 받기]]
@@ -218,6 +220,7 @@ AI 기술 조사와 직접 수행한 연구를 주제별로 모았습니다.
 
 메모리·스킬 진화, 신뢰성, 평가 방법과 연구 관점.
 
+- [[논문-아티클/heard-bench-paired-evidence-recall|heard-bench: 질문 언어만 바꿔 근거 검색 비교하기]]
 - [[논문-아티클/permem-bench-retention-retrieval-qa|PerMem-Bench v2 — 보존·검색·답변 실패를 나눠 보기]]
 - [[논문-아티클/agent-eval-outcomes-and-trials|에이전트 평가 설계 — 완료 주장·상태 변화·반복 신뢰성]]
 - [[논문-아티클/miroir-agent-evaluation|Miroir — 상태 리셋과 실제 결과 채점]]
