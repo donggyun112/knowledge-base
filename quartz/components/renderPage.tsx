@@ -336,6 +336,11 @@ export function renderPage(
   const frame = resolveFrame(frameName)
 
   const lang = componentData.fileData.frontmatter?.lang ?? cfg.locale?.split("-")[0] ?? "en"
+  const frontmatter = componentData.fileData.frontmatter
+  const radarReading =
+    typeof frontmatter?.radar_ring === "string" && typeof frontmatter?.reading_status === "string"
+      ? frontmatter.reading_status
+      : undefined
   const direction = i18n(cfg.locale).direction ?? "ltr"
   // During local dev (--serve), the dev server serves from root without the
   // baseUrl subpath, so basePath must be empty to avoid broken links.
@@ -346,7 +351,7 @@ export function renderPage(
   const doc = (
     <html lang={lang} dir={direction}>
       <Head {...componentData} />
-      <body data-slug={slug} data-basepath={basePath}>
+      <body data-slug={slug} data-basepath={basePath} data-radar-reading={radarReading}>
         {frame.css && <style dangerouslySetInnerHTML={{ __html: frame.css }} />}
         <div id="quartz-root" class="page" data-frame={frame.name}>
           <Body {...componentData}>

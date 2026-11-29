@@ -7,9 +7,57 @@ researched: 2026-11-29
 
 # 기술 레이더
 
-새로 수집한 기술 자료와 검토 중인 선택지를 살펴보는 공간이다. **영역별로 찾아보거나 채택 단계별로 비교하고, 상세 내용은 기존 주제별 글에서 읽는다.** 읽기 상태와 채택 판단은 따로 관리한다.
+최근 수집한 기술 글부터 살펴보세요. 읽음은 브라우저에 저장되며, 아래 채택 단계나 공개 기록은 바뀌지 않습니다.
 
 [[TECHNOLOGY-RADAR|운영 기준과 단계 정의]] · [지식베이스 홈](../)
+
+## 최근 수집
+
+수집일은 한국 시간 기준입니다.
+
+| 수집일 | 자료 | 살펴볼 점 |
+| --- | --- | --- |
+| 2026-11-29 | [Responses Tool Runner](../에이전트-스킬/responses-tool-runner-stream-dispatch) | 완성된 호출 항목, 전체 응답 검증, 실제 효과의 차이 |
+| 2026-11-29 | [PerMem-Bench v2](../논문-아티클/permem-bench-retention-retrieval-qa) | 같은 사실과 체크포인트로 보존·검색·답변을 나누는 평가 |
+| 2026-11-29 | [샌드박스 상태 복구](../LLM-추론-인프라/sandbox-persistence-boundaries) | 디스크 스냅샷, 메모리 재개와 템플릿의 보존 범위 |
+| 2026-11-28 | [Pydantic AI Harness](../에이전트-스킬/pydantic-harness-instruction-authority) | 운영자 지시와 파일·MCP 데이터의 출처, 로드와 재생의 구분 |
+| 2026-11-28 | [OpenSearch 하이브리드 필터](../RAG-검색-문서/opensearch-hybrid-fusion-filter-window) | 하위 쿼리 후보 윈도, 필터 위치, 두 번째 검색과 0점 기여 |
+| 2026-11-28 | [Docling PDF 페이지 무결성](../RAG-검색-문서/docling-pdf-source-page-integrity) | Native 페이지 누락과 VLM 중첩 출처의 원본 번호 |
+| 2026-11-27 | [LangGraph tools 스트림](../에이전트-스킬/langgraph-live-tool-events) | 큐 대기기, v2 공개 타입, 반환 전 소비 테스트 |
+| 2026-11-27 | [NAVER Care AI](../RAG-검색-문서/naver-care-ai-current-evidence) | 과거 사례 후보, 현재 상태, 코드 판정의 구분 |
+| 2026-11-26 | [Univer Worktree와 Compare](../에이전트-스킬/univer-worktree-review) | 문서 초안 격리, 구조화 diff, Unit별 반영과 XLSX 인도 검사 |
+| 2026-11-25 | [Nod 요청–작업 연결](../에이전트-스킬/nod-task-source-message) | 원본 요청 ID, 작업별 수정·중단, 입력이 몰리는 회귀 테스트 |
+| 2026-11-24 | [Safe Personal RSI](../에이전트-스킬/safe-personal-rsi-admission) | 현재 채택본 비교, 정상 승인 대조군, 독립 홀드아웃의 구분 |
+| 2026-11-23 | [토스 SNAP](../LLM-추론-인프라/toss-snap-selective-routing) | 기존 LLM과의 일치율, 소형 모델 채택률, 폴백 비용의 구분 |
+| 2026-11-22 | [Dify 도구 호출 ID](../에이전트-스킬/dify-tool-call-identity) | 청크 슬롯, 턴 간 이력 ID, 공급자 ID 복원의 구분 |
+| 2026-11-21 | [MCP Skills](../에이전트-스킬/mcp-skills-lazy-loading) | 목록과 필요 시 파일 읽기, 출처 검증, 실행 승인의 구분 |
+| 2026-11-20 | [OpenRouter 관리 키](../LLM-추론-인프라/openrouter-management-key-scopes) | 워크스페이스 범위·읽기 전용 권한·사용량 집계 범위의 구분 |
+| 2026-11-19 | [한국어 표 OCR](../RAG-검색-문서/korean-table-ocr-routing) | 셀과 헤더 연결, 병합 격자, 불필요한 OCR 호출 분리 |
+| 2026-11-18 | [큰 표의 QA](../RAG-검색-문서/table-qa-evidence-scope) | 하위 질의별 경로 선택과 집계 근거의 완전성 |
+| 2026-11-17 | [Miroir](../논문-아티클/miroir-agent-evaluation) | 에피소드 리셋·DB 순변화·외부 효과·허용 범위 채점 |
+| 2026-11-16 | [실행 중 지시 변경](../에이전트-스킬/steering-execution-boundaries) | 순차·병렬 도구의 입력 반영 경계와 후속 응답 추적 |
+| 2026-11-15 | [A2A Python 클러스터](../에이전트-스킬/a2a-python-cluster-recovery) | 출시된 상태 공유와 미병합 lease 복구·실패 확정의 경계 |
+| 2026-11-14 | [OpticalRAG](../RAG-검색-문서/opticalrag) | 시각 prefix와 전체 토큰·객관식 조건·CAP의 구분 |
+| 2026-11-13 | [MCP Tasks](../에이전트-스킬/mcp-tasks-cancellation-contract) | 비동기 생성·완료와 도구 오류·취소 접수·TTL의 경계 |
+| 2026-11-12 | [에이전트 평가 설계](../논문-아티클/agent-eval-outcomes-and-trials) | 상태 검사·trial 격리·pass@k와 pass^k의 구분 |
+| 2026-11-11 | [재시도 예산과 지터](../에이전트-스킬/retry-budget-and-jitter) | 타임아웃 범위·재시도 책임·부하 증폭과 지터의 한계 |
+| 2026-11-10 | [gVisor 보안 경계](../LLM-추론-인프라/gvisor-security-boundaries) | Sentry·호스트 경계와 테스트 명령의 파일 접근 기본값 |
+| 2026-11-09 | [txtai](../RAG-검색-문서/txtai-search-workflows) | 유사도 후보와 SQL 결합·입력 접근 기본값·스트리밍 실행의 경계 |
+| 2026-11-08 | [pgvector 필터 검색](../RAG-검색-문서/pgvector-filtered-ann) | 필터 후 후보 부족·반복 탐색·정렬과 recall·자원 상한의 구분 |
+| 2026-11-07 | [A2A 작업 수명주기](../에이전트-스킬/a2a-task-lifecycle) | 종료 상태·현재 상태 스냅샷·선택적 멱등성의 구분 |
+| 2026-11-06 | [Context as Infrastructure](../RAG-검색-문서/context-as-infrastructure) | 검색·읽기 표현·전처리 포함 총비용을 구분하는 검토 |
+| 2026-11-05 | [LLM Architecture Gallery](../LLM-추론-인프라/llm-architecture-gallery) | 모델 구조·전체/활성 파라미터·KV 캐시 추정의 한계 |
+| 2026-11-04 | [ParetoSaddler](../논문-아티클/paretosaddler) | 중간 후보 승격·최종 배포 선택·품질과 총비용의 분리 |
+| 2026-11-04 | [DSH Superagent](../에이전트-스킬/dsh-superagent-prototype) | Ticket/Assignment·트랜잭션·영속 Effects·복구 경계 |
+| 2026-11-03 | [멱등 API 재시도](../에이전트-스킬/idempotent-api-retries) | 요청 의도·원자성·의미상 동등한 응답·지연 요청 계약 |
+| 2026-11-02 | [stack-diagram](../에이전트-스킬/stack-diagram) | HTML 단일 원본·좌표 설계·로고와 렌더링 신뢰 경계 |
+| 2026-11-02 | [MCP 보안 경계](../에이전트-스킬/mcp-authorization-boundaries) | 토큰 대상·클라이언트별 동의·세션과 인증의 분리 |
+| 2026-11-01 | [Decision Gate / JevAct](../논문-아티클/decision-gate-jevact) | 실행 전 검증·예산 소진 시 무검사 실행·혼합 평가 결과 |
+| 2026-11-01 | [임베딩 모델 병합](../RAG-검색-문서/embedding-model-merging) | 공통 기반·입력 규칙·검색 회귀 평가 |
+| 2026-11-01 | [Lightpanda](../에이전트-스킬/lightpanda-browser) | DOM·JavaScript 자동화와 렌더링·세션·성능 해석의 경계 |
+| 2026-11-01 | [Agent Desktop](../에이전트-스킬/agent-desktop) | 접근성 트리 기반 대상 식별과 전달 증거에 따른 재시도 |
+| 2026-10-31 | [LangGraph Persistence](../에이전트-스킬/langgraph-persistence) | 스레드 실행 상태와 스레드 간 장기 지식의 분리 |
+| 2026-10-31 | [Claude Code sandboxing](../LLM-추론-인프라/claude-code-sandboxing) | 운영체제 수준의 파일·네트워크 경계와 자격 증명 분리 |
 
 ## 영역별 탐색
 
@@ -85,54 +133,6 @@ researched: 2026-11-29
 ### Caution
 
 구체적 위험이나 요구 충돌 때문에 신규 적용을 보류하는 선택. 현재 등록된 항목은 없다.
-
-## 최근 수집
-
-수집일은 KST 기준이며 발행일과 다르다. 신규 자료는 먼저 Assess에 놓고, 읽었다는 확인 없이 읽기 상태를 바꾸지 않는다.
-
-| 수집일 | 자료 | 살펴볼 점 |
-| --- | --- | --- |
-| 2026-11-29 | [Responses Tool Runner](../에이전트-스킬/responses-tool-runner-stream-dispatch) | 완성된 호출 항목, 전체 응답 검증, 실제 효과의 차이 |
-| 2026-11-29 | [PerMem-Bench v2](../논문-아티클/permem-bench-retention-retrieval-qa) | 같은 사실과 체크포인트로 보존·검색·답변을 나누는 평가 |
-| 2026-11-29 | [샌드박스 상태 복구](../LLM-추론-인프라/sandbox-persistence-boundaries) | 디스크 스냅샷, 메모리 재개와 템플릿의 보존 범위 |
-| 2026-11-28 | [Pydantic AI Harness](../에이전트-스킬/pydantic-harness-instruction-authority) | 운영자 지시와 파일·MCP 데이터의 출처, 로드와 재생의 구분 |
-| 2026-11-28 | [OpenSearch 하이브리드 필터](../RAG-검색-문서/opensearch-hybrid-fusion-filter-window) | 하위 쿼리 후보 윈도, 필터 위치, 두 번째 검색과 0점 기여 |
-| 2026-11-28 | [Docling PDF 페이지 무결성](../RAG-검색-문서/docling-pdf-source-page-integrity) | Native 페이지 누락과 VLM 중첩 출처의 원본 번호 |
-| 2026-11-27 | [LangGraph tools 스트림](../에이전트-스킬/langgraph-live-tool-events) | 큐 대기기, v2 공개 타입, 반환 전 소비 테스트 |
-| 2026-11-27 | [NAVER Care AI](../RAG-검색-문서/naver-care-ai-current-evidence) | 과거 사례 후보, 현재 상태, 코드 판정의 구분 |
-| 2026-11-26 | [Univer Worktree와 Compare](../에이전트-스킬/univer-worktree-review) | 문서 초안 격리, 구조화 diff, Unit별 반영과 XLSX 인도 검사 |
-| 2026-11-25 | [Nod 요청–작업 연결](../에이전트-스킬/nod-task-source-message) | 원본 요청 ID, 작업별 수정·중단, 입력이 몰리는 회귀 테스트 |
-| 2026-11-24 | [Safe Personal RSI](../에이전트-스킬/safe-personal-rsi-admission) | 현재 채택본 비교, 정상 승인 대조군, 독립 홀드아웃의 구분 |
-| 2026-11-23 | [토스 SNAP](../LLM-추론-인프라/toss-snap-selective-routing) | 기존 LLM과의 일치율, 소형 모델 채택률, 폴백 비용의 구분 |
-| 2026-11-22 | [Dify 도구 호출 ID](../에이전트-스킬/dify-tool-call-identity) | 청크 슬롯, 턴 간 이력 ID, 공급자 ID 복원의 구분 |
-| 2026-11-21 | [MCP Skills](../에이전트-스킬/mcp-skills-lazy-loading) | 목록과 필요 시 파일 읽기, 출처 검증, 실행 승인의 구분 |
-| 2026-11-20 | [OpenRouter 관리 키](../LLM-추론-인프라/openrouter-management-key-scopes) | 워크스페이스 범위·읽기 전용 권한·사용량 집계 범위의 구분 |
-| 2026-11-19 | [한국어 표 OCR](../RAG-검색-문서/korean-table-ocr-routing) | 셀과 헤더 연결, 병합 격자, 불필요한 OCR 호출 분리 |
-| 2026-11-18 | [큰 표의 QA](../RAG-검색-문서/table-qa-evidence-scope) | 하위 질의별 경로 선택과 집계 근거의 완전성 |
-| 2026-11-17 | [Miroir](../논문-아티클/miroir-agent-evaluation) | 에피소드 리셋·DB 순변화·외부 효과·허용 범위 채점 |
-| 2026-11-16 | [실행 중 지시 변경](../에이전트-스킬/steering-execution-boundaries) | 순차·병렬 도구의 입력 반영 경계와 후속 응답 추적 |
-| 2026-11-15 | [A2A Python 클러스터](../에이전트-스킬/a2a-python-cluster-recovery) | 출시된 상태 공유와 미병합 lease 복구·실패 확정의 경계 |
-| 2026-11-14 | [OpticalRAG](../RAG-검색-문서/opticalrag) | 시각 prefix와 전체 토큰·객관식 조건·CAP의 구분 |
-| 2026-11-13 | [MCP Tasks](../에이전트-스킬/mcp-tasks-cancellation-contract) | 비동기 생성·완료와 도구 오류·취소 접수·TTL의 경계 |
-| 2026-11-12 | [에이전트 평가 설계](../논문-아티클/agent-eval-outcomes-and-trials) | 상태 검사·trial 격리·pass@k와 pass^k의 구분 |
-| 2026-11-11 | [재시도 예산과 지터](../에이전트-스킬/retry-budget-and-jitter) | 타임아웃 범위·재시도 책임·부하 증폭과 지터의 한계 |
-| 2026-11-10 | [gVisor 보안 경계](../LLM-추론-인프라/gvisor-security-boundaries) | Sentry·호스트 경계와 테스트 명령의 파일 접근 기본값 |
-| 2026-11-09 | [txtai](../RAG-검색-문서/txtai-search-workflows) | 유사도 후보와 SQL 결합·입력 접근 기본값·스트리밍 실행의 경계 |
-| 2026-11-08 | [pgvector 필터 검색](../RAG-검색-문서/pgvector-filtered-ann) | 필터 후 후보 부족·반복 탐색·정렬과 recall·자원 상한의 구분 |
-| 2026-11-07 | [A2A 작업 수명주기](../에이전트-스킬/a2a-task-lifecycle) | 종료 상태·현재 상태 스냅샷·선택적 멱등성의 구분 |
-| 2026-11-06 | [Context as Infrastructure](../RAG-검색-문서/context-as-infrastructure) | 검색·읽기 표현·전처리 포함 총비용을 구분하는 검토 |
-| 2026-11-05 | [LLM Architecture Gallery](../LLM-추론-인프라/llm-architecture-gallery) | 모델 구조·전체/활성 파라미터·KV 캐시 추정의 한계 |
-| 2026-11-04 | [ParetoSaddler](../논문-아티클/paretosaddler) | 중간 후보 승격·최종 배포 선택·품질과 총비용의 분리 |
-| 2026-11-04 | [DSH Superagent](../에이전트-스킬/dsh-superagent-prototype) | Ticket/Assignment·트랜잭션·영속 Effects·복구 경계 |
-| 2026-11-03 | [멱등 API 재시도](../에이전트-스킬/idempotent-api-retries) | 요청 의도·원자성·의미상 동등한 응답·지연 요청 계약 |
-| 2026-11-02 | [stack-diagram](../에이전트-스킬/stack-diagram) | HTML 단일 원본·좌표 설계·로고와 렌더링 신뢰 경계 |
-| 2026-11-02 | [MCP 보안 경계](../에이전트-스킬/mcp-authorization-boundaries) | 토큰 대상·클라이언트별 동의·세션과 인증의 분리 |
-| 2026-11-01 | [Decision Gate / JevAct](../논문-아티클/decision-gate-jevact) | 실행 전 검증·예산 소진 시 무검사 실행·혼합 평가 결과 |
-| 2026-11-01 | [임베딩 모델 병합](../RAG-검색-문서/embedding-model-merging) | 공통 기반·입력 규칙·검색 회귀 평가 |
-| 2026-11-01 | [Lightpanda](../에이전트-스킬/lightpanda-browser) | DOM·JavaScript 자동화와 렌더링·세션·성능 해석의 경계 |
-| 2026-11-01 | [Agent Desktop](../에이전트-스킬/agent-desktop) | 접근성 트리 기반 대상 식별과 전달 증거에 따른 재시도 |
-| 2026-10-31 | [LangGraph Persistence](../에이전트-스킬/langgraph-persistence) | 스레드 실행 상태와 스레드 간 장기 지식의 분리 |
-| 2026-10-31 | [Claude Code sandboxing](../LLM-추론-인프라/claude-code-sandboxing) | 운영체제 수준의 파일·네트워크 경계와 자격 증명 분리 |
 
 ## 결정 이력
 
