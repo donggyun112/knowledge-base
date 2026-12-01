@@ -3,7 +3,7 @@ title: 기술 레이더 기법
 type: radar-quadrant
 radar_quadrant: Techniques
 tags: [technology-radar]
-researched: 2026-11-30
+researched: 2026-12-01
 ---
 
 # 기법
@@ -21,6 +21,15 @@ researched: 2026-11-30
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [공유 메모리의 검색 노출](../논문-아티클/shared-memory-view-exposure)
+
+답변에 비공개 사실이 없더라도 검색 단계에서 노출됐는지 별도 검사.
+
+- **수집일**: 2026-12-01 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 원문 표와 저자 감사 방법 검토. 검색·생성 재실행하지 않음
+- **다음 질문**: 응답 검사와 별도로 금지된 검색 단위가 모델에 전달됐는지 확인하는가?
 
 ### [heard-bench 이중언어 검색](../논문-아티클/heard-bench-paired-evidence-recall)
 

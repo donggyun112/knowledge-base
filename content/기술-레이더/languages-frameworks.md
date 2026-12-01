@@ -3,7 +3,7 @@ title: 기술 레이더 언어와 프레임워크
 type: radar-quadrant
 radar_quadrant: Languages and frameworks
 tags: [technology-radar]
-researched: 2026-11-30
+researched: 2026-12-01
 ---
 
 # 언어와 프레임워크
@@ -21,6 +21,15 @@ researched: 2026-11-30
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [ADK A2A 응답 저장](../에이전트-스킬/adk-a2a-stream-session-finality)
+
+실시간 청크, 최종 이벤트, 새로 연 세션의 본문을 따로 확인.
+
+- **수집일**: 2026-12-01 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 릴리스·되돌림 커밋·태그 소스 검토. 재현하지 않음
+- **다음 질문**: 스트림이 끝난 뒤 세션을 새로 열어도 완전한 답변이 한 번만 보이는가?
 
 ### [LangGraph 메시지 ID](../에이전트-스킬/langgraph-message-id-replay)
 

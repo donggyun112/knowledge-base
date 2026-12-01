@@ -3,7 +3,7 @@ title: 기술 레이더 도구
 type: radar-quadrant
 radar_quadrant: Tools
 tags: [technology-radar]
-researched: 2026-11-30
+researched: 2026-12-01
 ---
 
 # 도구
@@ -21,6 +21,15 @@ researched: 2026-11-30
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [RHWP 셀별 승인과 저장](../RAG-검색-문서/rhwp-cell-approval-roundtrip)
+
+순서를 바꿔 승인한 셀과 거부한 셀을 저장된 HWPX에서 구분.
+
+- **수집일**: 2026-12-01 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 공개 로드맵의 기여자 보고 검토. 실행하지 않음
+- **다음 질문**: 부분 승인 후 문서를 다시 열어도 승인된 값만 남고 표 구조는 유지되는가?
 
 ### [AutoRAG 파싱본 검색](../RAG-검색-문서/autorag-parsed-mirror-evidence)
 
