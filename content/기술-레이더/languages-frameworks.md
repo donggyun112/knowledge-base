@@ -3,7 +3,7 @@ title: 기술 레이더 언어와 프레임워크
 type: radar-quadrant
 radar_quadrant: Languages and frameworks
 tags: [technology-radar]
-researched: 2026-12-01
+researched: 2026-12-02
 ---
 
 # 언어와 프레임워크
@@ -21,6 +21,15 @@ researched: 2026-12-01
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [OpenCode 프롬프트 접수](../에이전트-스킬/opencode-prompt-admission)
+
+같은 요청 ID를 한 번만 접수해도 동시 요청의 준비 훅은 여러 번 실행될 수 있음.
+
+- **수집일**: 2026-12-02 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 공식 플러그인·서버 API 문서 검토. 실행하지 않음
+- **다음 질문**: 접수·훅 실행·중단 뒤 전달을 각각 어떤 기록으로 확인하는가?
 
 ### [ADK A2A 응답 저장](../에이전트-스킬/adk-a2a-stream-session-finality)
 

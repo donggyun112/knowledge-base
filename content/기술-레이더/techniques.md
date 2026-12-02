@@ -3,7 +3,7 @@ title: 기술 레이더 기법
 type: radar-quadrant
 radar_quadrant: Techniques
 tags: [technology-radar]
-researched: 2026-12-01
+researched: 2026-12-02
 ---
 
 # 기법
@@ -21,6 +21,15 @@ researched: 2026-12-01
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [IndexRAG 원문 근거](../논문-아티클/indexrag-bridging-evidence)
+
+문서 연결문이 정답률을 높여도 원문 검색 재현율은 떨어질 수 있음.
+
+- **수집일**: 2026-12-02 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 논문 표 8–9와 부록 F 검토. 재현하지 않음
+- **다음 질문**: 연결문으로 원문을 다시 불러오면 필요한 근거가 모두 답변에 남는가?
 
 ### [공유 메모리의 검색 노출](../논문-아티클/shared-memory-view-exposure)
 

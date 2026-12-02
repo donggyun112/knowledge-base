@@ -132,6 +132,7 @@ AI 기술 조사와 직접 수행한 연구를 주제별로 모았습니다.
 
 에이전트 런타임, 도구 실행, 스킬과 개발 워크플로.
 
+- [[에이전트-스킬/opencode-prompt-admission|OpenCode: 프롬프트 한 번 접수와 훅 한 번 실행은 다르다]]
 - [[에이전트-스킬/adk-a2a-stream-session-finality|ADK A2A: 화면에 보인 답변이 세션에 남는 조건]]
 - [[에이전트-스킬/langgraph-message-id-replay|LangGraph 메시지 ID: 저장할 때 한 번 정하기]]
 - [[에이전트-스킬/responses-tool-runner-stream-dispatch|Responses Tool Runner — 완성된 호출을 언제 실행할 것인가]]
@@ -222,6 +223,7 @@ AI 기술 조사와 직접 수행한 연구를 주제별로 모았습니다.
 
 메모리·스킬 진화, 신뢰성, 평가 방법과 연구 관점.
 
+- [[논문-아티클/indexrag-bridging-evidence|IndexRAG: 답변 개선과 원문 근거 손실]]
 - [[논문-아티클/shared-memory-view-exposure|공유 메모리: 검색으로 노출된 근거와 답변을 따로 재기]]
 - [[논문-아티클/heard-bench-paired-evidence-recall|heard-bench: 질문 언어만 바꿔 근거 검색 비교하기]]
 - [[논문-아티클/permem-bench-retention-retrieval-qa|PerMem-Bench v2 — 보존·검색·답변 실패를 나눠 보기]]

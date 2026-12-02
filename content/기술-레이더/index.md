@@ -2,7 +2,7 @@
 title: 기술 레이더
 type: radar
 tags: [technology-radar]
-researched: 2026-12-01
+researched: 2026-12-02
 ---
 
 # 기술 레이더
@@ -17,6 +17,8 @@ researched: 2026-12-01
 
 | 수집일 | 자료 | 살펴볼 점 |
 | --- | --- | --- |
+| 2026-12-02 | [IndexRAG 원문 근거](../논문-아티클/indexrag-bridging-evidence) | 문서 연결문이 정답률을 높여도 원문 검색 재현율은 떨어질 수 있음 |
+| 2026-12-02 | [OpenCode 프롬프트 접수](../에이전트-스킬/opencode-prompt-admission) | 같은 요청 ID를 한 번만 접수해도 동시 요청의 준비 훅은 여러 번 실행될 수 있음 |
 | 2026-12-01 | [ADK A2A 응답 저장](../에이전트-스킬/adk-a2a-stream-session-finality) | 실시간 청크, 최종 이벤트, 새로 연 세션의 본문을 따로 확인 |
 | 2026-12-01 | [공유 메모리의 검색 노출](../논문-아티클/shared-memory-view-exposure) | 답변에 비공개 사실이 없더라도 검색 단계에서 노출됐는지 별도 검사 |
 | 2026-12-01 | [RHWP 셀별 승인과 저장](../RAG-검색-문서/rhwp-cell-approval-roundtrip) | 순서를 바꿔 승인한 셀과 거부한 셀을 저장된 HWPX에서 구분 |
@@ -94,6 +96,8 @@ researched: 2026-12-01
 
 | 자료 | 영역 | 읽기 상태 | 다음 질문 |
 | --- | --- | --- | --- |
+| [IndexRAG 원문 근거](../논문-아티클/indexrag-bridging-evidence) | 기법 | 읽기 전 | 연결문으로 원문을 다시 불러오면 필요한 근거가 모두 답변에 남는가? |
+| [OpenCode 프롬프트 접수](../에이전트-스킬/opencode-prompt-admission) | 언어와 프레임워크 | 읽기 전 | 접수·훅 실행·중단 뒤 전달을 각각 어떤 기록으로 확인하는가? |
 | [ADK A2A 응답 저장](../에이전트-스킬/adk-a2a-stream-session-finality) | 언어와 프레임워크 | 읽기 전 | 스트림이 끝난 뒤 세션을 새로 열어도 완전한 답변이 한 번만 보이는가? |
 | [공유 메모리의 검색 노출](../논문-아티클/shared-memory-view-exposure) | 기법 | 읽기 전 | 응답 검사와 별도로 금지된 검색 단위가 모델에 전달됐는지 확인하는가? |
 | [RHWP 셀별 승인과 저장](../RAG-검색-문서/rhwp-cell-approval-roundtrip) | 도구 | 읽기 전 | 부분 승인 후 문서를 다시 열어도 승인된 값만 남고 표 구조는 유지되는가? |
@@ -147,6 +151,10 @@ researched: 2026-12-01
 구체적 위험이나 요구 충돌 때문에 신규 적용을 보류하는 선택. 현재 등록된 항목은 없다.
 
 ## 결정 이력
+
+- **2026-12-02**: IndexRAG 원문 근거 항목을 Techniques / Assess에 등록했다. 논문 표 8–9와 부록 F 검토. 재현하지 않음. 읽기 상태는 읽기 전이다.
+
+- **2026-12-02**: OpenCode 프롬프트 접수 항목을 Languages and frameworks / Assess에 등록했다. 공식 플러그인·서버 API 문서 검토. 실행하지 않음. 읽기 상태는 읽기 전이다.
 
 - **2026-12-01**: ADK A2A 응답 저장 항목을 Languages and frameworks / Assess에 등록했다. 릴리스·되돌림 커밋·태그 소스 검토. 재현하지 않음. 읽기 상태는 읽기 전이다.
 
