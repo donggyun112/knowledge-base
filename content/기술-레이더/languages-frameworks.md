@@ -3,7 +3,7 @@ title: 기술 레이더 언어와 프레임워크
 type: radar-quadrant
 radar_quadrant: Languages and frameworks
 tags: [technology-radar]
-researched: 2026-12-02
+researched: 2026-12-03
 ---
 
 # 언어와 프레임워크
@@ -21,6 +21,24 @@ researched: 2026-12-02
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [Pydantic AI 스트림 거절 신호](../에이전트-스킬/pydantic-stream-rejection-boundary)
+
+거절된 초안과 재시도 답변을 이벤트로 구분.
+
+- **수집일**: 2026-12-03 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: v2.78.0 릴리스와 병합 PR 검토. 재현하지 않음
+- **다음 질문**: 거절된 초안이 재시도 답변이나 새로 열린 대화에 섞이지 않는가?
+
+### [DBOS 되감기와 실행 이력](../에이전트-스킬/dbos-rewind-attempt-stream)
+
+같은 워크플로 ID 아래 이전 출력과 재실행 출력이 함께 남음.
+
+- **수집일**: 2026-12-03 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 공식 API와 3.7.0 태그 테스트 검토. 재현하지 않음
+- **다음 질문**: 같은 작업 ID에서 어느 시도의 출력을 사용자 이력에 반영할 것인가?
 
 ### [OpenCode 프롬프트 접수](../에이전트-스킬/opencode-prompt-admission)
 

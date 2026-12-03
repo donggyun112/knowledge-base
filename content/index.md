@@ -132,6 +132,8 @@ AI 기술 조사와 직접 수행한 연구를 주제별로 모았습니다.
 
 에이전트 런타임, 도구 실행, 스킬과 개발 워크플로.
 
+- [[에이전트-스킬/pydantic-stream-rejection-boundary|Pydantic AI: 이미 흘러간 답변을 거절하고 다시 시작할 때]]
+- [[에이전트-스킬/dbos-rewind-attempt-stream|DBOS: 작업을 되감아도 이전 스트림은 남는다]]
 - [[에이전트-스킬/opencode-prompt-admission|OpenCode: 프롬프트 한 번 접수와 훅 한 번 실행은 다르다]]
 - [[에이전트-스킬/adk-a2a-stream-session-finality|ADK A2A: 화면에 보인 답변이 세션에 남는 조건]]
 - [[에이전트-스킬/langgraph-message-id-replay|LangGraph 메시지 ID: 저장할 때 한 번 정하기]]
