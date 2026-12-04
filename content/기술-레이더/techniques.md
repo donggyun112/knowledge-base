@@ -3,7 +3,7 @@ title: 기술 레이더 기법
 type: radar-quadrant
 radar_quadrant: Techniques
 tags: [technology-radar]
-researched: 2026-12-02
+researched: 2026-12-05
 ---
 
 # 기법
@@ -21,6 +21,15 @@ researched: 2026-12-02
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [GraphRAG 입력 토큰 대조](../논문-아티클/graphrag-token-matched-baseline)
+
+원문 청크를 더 넣은 일반 RAG와 그래프 검색을 비슷한 입력 길이로 비교.
+
+- **수집일**: 2026-12-05 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 논문 v4 부록 C와 표 15 검토. 재현하지 않음
+- **다음 질문**: 같은 입력 길이에서도 시점·순서 질문에 그래프가 도움이 되는가?
 
 ### [IndexRAG 원문 근거](../논문-아티클/indexrag-bridging-evidence)
 

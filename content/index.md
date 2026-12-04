@@ -227,6 +227,7 @@ AI 기술 조사와 직접 수행한 연구를 주제별로 모았습니다.
 
 메모리·스킬 진화, 신뢰성, 평가 방법과 연구 관점.
 
+- [[논문-아티클/graphrag-token-matched-baseline|GraphRAG를 비교할 때 입력 토큰부터 맞추기]]
 - [[논문-아티클/indexrag-bridging-evidence|IndexRAG: 답변 개선과 원문 근거 손실]]
 - [[논문-아티클/shared-memory-view-exposure|공유 메모리: 검색으로 노출된 근거와 답변을 따로 재기]]
 - [[논문-아티클/heard-bench-paired-evidence-recall|heard-bench: 질문 언어만 바꿔 근거 검색 비교하기]]

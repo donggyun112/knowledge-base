@@ -2,7 +2,7 @@
 title: 기술 레이더
 type: radar
 tags: [technology-radar]
-researched: 2026-12-04
+researched: 2026-12-05
 ---
 
 # 기술 레이더
@@ -17,6 +17,7 @@ researched: 2026-12-04
 
 | 수집일 | 자료 | 살펴볼 점 |
 | --- | --- | --- |
+| 2026-12-05 | [GraphRAG 입력 토큰 대조](../논문-아티클/graphrag-token-matched-baseline) | 원문을 더 넣은 일반 RAG를 대조군으로 두고 질문 유형별 차이 비교 |
 | 2026-12-04 | [RHWP 부분 PDF와 원본 쪽](../RAG-검색-문서/rhwp-pdf-partial-page-map) | PDF 쪽 누락과 OCR 대상, 원본 쪽 인용을 구분 |
 | 2026-12-04 | [Google Agents CLI 로그와 파일 보존](../에이전트-스킬/agents-cli-telemetry-artifact-storage) | 트레이스 본문, 별도 입출력 업로드, 결과 파일 저장을 구분 |
 | 2026-12-03 | [Pydantic AI 스트림 거절 신호](../에이전트-스킬/pydantic-stream-rejection-boundary) | 거절된 초안과 재시도 답변을 이벤트로 구분 |
@@ -75,7 +76,7 @@ researched: 2026-12-04
 
 | 영역 | 다루는 질문 | 현재 등록 |
 | --- | --- | --- |
-| [기법](techniques) | 어떤 평가·설계·복구 방식을 쓸 것인가? | 공유 메모리의 검색 노출, heard-bench 이중언어 검색, PerMem-Bench v2, NAVER Care AI, Nod 요청–작업 연결, Safe Personal RSI, 토스 SNAP, Dify 도구 호출 ID, MCP Skills, 한국어 표 OCR, 큰 표의 QA, 실행 중 지시 변경, OpticalRAG, MCP Tasks, 에이전트 평가 설계, 재시도 예산과 지터, A2A 작업 수명주기, Context as Infrastructure, ParetoSaddler, 멱등 API 재시도, MCP 보안 경계, Decision Gate, 임베딩 모델 병합 |
+| [기법](techniques) | 어떤 평가·설계·복구 방식을 쓸 것인가? | GraphRAG 입력 토큰 대조, 공유 메모리의 검색 노출, heard-bench 이중언어 검색, PerMem-Bench v2, NAVER Care AI, Nod 요청–작업 연결, Safe Personal RSI, 토스 SNAP, Dify 도구 호출 ID, MCP Skills, 한국어 표 OCR, 큰 표의 QA, 실행 중 지시 변경, OpticalRAG, MCP Tasks, 에이전트 평가 설계, 재시도 예산과 지터, A2A 작업 수명주기, Context as Infrastructure, ParetoSaddler, 멱등 API 재시도, MCP 보안 경계, Decision Gate, 임베딩 모델 병합 |
 | [플랫폼](platforms) | 어떤 실행·격리·배포 환경을 쓸 것인가? | 샌드박스 상태 복구, OpenRouter 관리 키, gVisor 보안 경계, 샌드박스의 파일과 네트워크 경계 |
 | [도구](tools) | 어떤 개발·평가·운영 도구를 쓸 것인가? | RHWP 부분 PDF와 원본 쪽, Google Agents CLI 로그와 파일 보존, RHWP 셀별 승인과 저장, AutoRAG 파싱본 검색, OpenSearch 하이브리드 필터, Docling PDF 페이지 무결성, Miroir, pgvector 필터 검색, LLM Architecture Gallery, DSH Superagent, stack-diagram, Agent Desktop, Lightpanda |
 | [언어와 프레임워크](languages-frameworks) | 어떤 언어·SDK·런타임을 쓸 것인가? | Pydantic AI 스트림 거절 신호, DBOS 되감기와 실행 이력, ADK A2A 응답 저장, LangGraph 메시지 ID, Responses Tool Runner, Pydantic AI Harness, LangGraph tools 스트림, Univer Worktree와 Compare, A2A Python 클러스터, txtai, LangGraph의 실행 상태와 장기 메모리 |
@@ -100,6 +101,7 @@ researched: 2026-12-04
 
 | 자료 | 영역 | 읽기 상태 | 다음 질문 |
 | --- | --- | --- | --- |
+| [GraphRAG 입력 토큰 대조](../논문-아티클/graphrag-token-matched-baseline) | 기법 | 읽기 전 | 같은 입력 길이에서도 시점·순서 질문에 그래프가 도움이 되는가? |
 | [RHWP 부분 PDF와 원본 쪽](../RAG-검색-문서/rhwp-pdf-partial-page-map) | 도구 | 읽기 전 | 누락된 쪽은 다시 렌더링하고 보이지만 텍스트가 없는 쪽만 OCR로 보내는가? |
 | [Google Agents CLI 로그와 파일 보존](../에이전트-스킬/agents-cli-telemetry-artifact-storage) | 도구 | 읽기 전 | 프롬프트 업로드를 꺼도 결과 파일이 재시작 뒤 남는가? |
 | [Pydantic AI 스트림 거절 신호](../에이전트-스킬/pydantic-stream-rejection-boundary) | 언어와 프레임워크 | 읽기 전 | 거절된 초안이 재시도 답변이나 새로 열린 대화에 섞이지 않는가? |
@@ -160,6 +162,7 @@ researched: 2026-12-04
 
 ## 결정 이력
 
+- **2026-12-05**: GraphRAG 입력 토큰 대조 항목을 Techniques / Assess에 등록했다. 논문 v4의 입력 길이 대조를 검토했으며 재현은 하지 않았다. 읽기 상태는 읽기 전이다.
 - **2026-12-04**: RHWP 부분 PDF와 원본 쪽 항목을 Tools / Assess에 등록했다. 공개 PR과 기여자 검증 보고를 검토했으며 재현은 하지 않았다. 읽기 상태는 읽기 전이다.
 - **2026-12-04**: Google Agents CLI 로그와 파일 보존 항목을 Tools / Assess에 등록했다. v1.17.0 릴리스와 공식 관측 문서를 검토했으며 재현은 하지 않았다. 읽기 상태는 읽기 전이다.
 
