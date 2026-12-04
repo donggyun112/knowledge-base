@@ -3,7 +3,7 @@ title: 기술 레이더 도구
 type: radar-quadrant
 radar_quadrant: Tools
 tags: [technology-radar]
-researched: 2026-12-01
+researched: 2026-12-04
 ---
 
 # 도구
@@ -21,6 +21,24 @@ researched: 2026-12-01
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [RHWP 부분 PDF와 원본 쪽](../RAG-검색-문서/rhwp-pdf-partial-page-map)
+
+PDF 쪽 누락과 OCR 대상, 원본 쪽 인용을 구분.
+
+- **수집일**: 2026-12-04 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 공개 PR과 기여자 검증 보고 검토. 직접 재현하지 않음
+- **다음 질문**: 누락된 쪽은 다시 렌더링하고 보이지만 텍스트가 없는 쪽만 OCR로 보내는가?
+
+### [Google Agents CLI 로그와 파일 보존](../에이전트-스킬/agents-cli-telemetry-artifact-storage)
+
+트레이스 본문, 별도 입출력 업로드, 결과 파일 저장을 구분.
+
+- **수집일**: 2026-12-04 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: v1.17.0 릴리스와 공식 관측 문서 검토. 직접 재현하지 않음
+- **다음 질문**: 프롬프트 업로드를 꺼도 결과 파일이 재시작 뒤 남는가?
 
 ### [RHWP 셀별 승인과 저장](../RAG-검색-문서/rhwp-cell-approval-roundtrip)
 

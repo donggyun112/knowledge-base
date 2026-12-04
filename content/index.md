@@ -99,6 +99,7 @@ AI 기술 조사와 직접 수행한 연구를 주제별로 모았습니다.
 
 희소·벡터·그래프 검색, 문서 색인과 파싱, 검색 품질 평가.
 
+- [[RAG-검색-문서/rhwp-pdf-partial-page-map|RHWP: PDF에서 빠진 쪽과 OCR이 필요한 쪽은 다르다]]
 - [[RAG-검색-문서/rhwp-cell-approval-roundtrip|RHWP: 승인한 셀만 저장됐는지 다시 열어 확인하기]]
 - [[RAG-검색-문서/autorag-parsed-mirror-evidence|AutoRAG 파싱본 검색: 코드를 찾고 원문으로 돌아가기]]
 - [[RAG-검색-문서/opensearch-hybrid-fusion-filter-window|OpenSearch 하이브리드 검색 — 필터 위치가 후보를 바꾼다]]
@@ -132,6 +133,7 @@ AI 기술 조사와 직접 수행한 연구를 주제별로 모았습니다.
 
 에이전트 런타임, 도구 실행, 스킬과 개발 워크플로.
 
+- [[에이전트-스킬/agents-cli-telemetry-artifact-storage|Google Agents CLI: 트레이스에 본문이 없어도 프롬프트는 남을 수 있다]]
 - [[에이전트-스킬/pydantic-stream-rejection-boundary|Pydantic AI: 이미 흘러간 답변을 거절하고 다시 시작할 때]]
 - [[에이전트-스킬/dbos-rewind-attempt-stream|DBOS: 작업을 되감아도 이전 스트림은 남는다]]
 - [[에이전트-스킬/opencode-prompt-admission|OpenCode: 프롬프트 한 번 접수와 훅 한 번 실행은 다르다]]
