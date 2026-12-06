@@ -227,6 +227,7 @@ AI 기술 조사와 직접 수행한 연구를 주제별로 모았습니다.
 
 메모리·스킬 진화, 신뢰성, 평가 방법과 연구 관점.
 
+- [[논문-아티클/freehand-context-edit-cache|FreeHand: 문맥을 줄여도 캐시 비용이 바로 줄지는 않는다]]
 - [[논문-아티클/graphrag-token-matched-baseline|GraphRAG를 비교할 때 입력 토큰부터 맞추기]]
 - [[논문-아티클/indexrag-bridging-evidence|IndexRAG: 답변 개선과 원문 근거 손실]]
 - [[논문-아티클/shared-memory-view-exposure|공유 메모리: 검색으로 노출된 근거와 답변을 따로 재기]]

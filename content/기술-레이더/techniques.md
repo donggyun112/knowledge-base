@@ -3,7 +3,7 @@ title: 기술 레이더 기법
 type: radar-quadrant
 radar_quadrant: Techniques
 tags: [technology-radar]
-researched: 2026-12-05
+researched: 2026-12-06
 ---
 
 # 기법
@@ -21,6 +21,15 @@ researched: 2026-12-05
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [FreeHand 문맥 편집과 캐시](../논문-아티클/freehand-context-edit-cache)
+
+문맥 편집으로 줄인 입력과 캐시 재계산 비용을 따로 본다.
+
+- **수집일**: 2026-12-06 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 공개 논문과 실행 루프 검토. 입력비 계산 예시만 확인했고 성능은 재현하지 않음
+- **다음 질문**: 긴 로그를 처음부터 짧게 보내는 편이 나중에 편집하는 것보다 나은가?
 
 ### [GraphRAG 입력 토큰 대조](../논문-아티클/graphrag-token-matched-baseline)
 
