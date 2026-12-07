@@ -2,7 +2,7 @@
 title: 기술 레이더
 type: radar
 tags: [technology-radar]
-researched: 2026-12-06
+researched: 2026-12-07
 ---
 
 # 기술 레이더
@@ -17,6 +17,7 @@ researched: 2026-12-06
 
 | 수집일 | 자료 | 살펴볼 점 |
 | --- | --- | --- |
+| 2026-12-07 | [Pydantic AI 한국어 도구 검색](../에이전트-스킬/pydantic-korean-tool-search-cache) | 한글 도구 발견과 Gemini의 검색 후 캐시 비용을 구분 |
 | 2026-12-06 | [FreeHand 문맥 편집과 캐시](../논문-아티클/freehand-context-edit-cache) | 같은 로그를 줄여도 편집 위치에 따라 캐시 재계산 비용이 달라짐 |
 | 2026-12-05 | [GraphRAG 입력 토큰 대조](../논문-아티클/graphrag-token-matched-baseline) | 원문을 더 넣은 일반 RAG를 대조군으로 두고 질문 유형별 차이 비교 |
 | 2026-12-04 | [RHWP 부분 PDF와 원본 쪽](../RAG-검색-문서/rhwp-pdf-partial-page-map) | PDF 쪽 누락과 OCR 대상, 원본 쪽 인용을 구분 |
@@ -80,7 +81,7 @@ researched: 2026-12-06
 | [기법](techniques) | 어떤 평가·설계·복구 방식을 쓸 것인가? | FreeHand 문맥 편집과 캐시, GraphRAG 입력 토큰 대조, 공유 메모리의 검색 노출, heard-bench 이중언어 검색, PerMem-Bench v2, NAVER Care AI, Nod 요청–작업 연결, Safe Personal RSI, 토스 SNAP, Dify 도구 호출 ID, MCP Skills, 한국어 표 OCR, 큰 표의 QA, 실행 중 지시 변경, OpticalRAG, MCP Tasks, 에이전트 평가 설계, 재시도 예산과 지터, A2A 작업 수명주기, Context as Infrastructure, ParetoSaddler, 멱등 API 재시도, MCP 보안 경계, Decision Gate, 임베딩 모델 병합 |
 | [플랫폼](platforms) | 어떤 실행·격리·배포 환경을 쓸 것인가? | 샌드박스 상태 복구, OpenRouter 관리 키, gVisor 보안 경계, 샌드박스의 파일과 네트워크 경계 |
 | [도구](tools) | 어떤 개발·평가·운영 도구를 쓸 것인가? | RHWP 부분 PDF와 원본 쪽, Google Agents CLI 로그와 파일 보존, RHWP 셀별 승인과 저장, AutoRAG 파싱본 검색, OpenSearch 하이브리드 필터, Docling PDF 페이지 무결성, Miroir, pgvector 필터 검색, LLM Architecture Gallery, DSH Superagent, stack-diagram, Agent Desktop, Lightpanda |
-| [언어와 프레임워크](languages-frameworks) | 어떤 언어·SDK·런타임을 쓸 것인가? | Pydantic AI 스트림 거절 신호, DBOS 되감기와 실행 이력, ADK A2A 응답 저장, LangGraph 메시지 ID, Responses Tool Runner, Pydantic AI Harness, LangGraph tools 스트림, Univer Worktree와 Compare, A2A Python 클러스터, txtai, LangGraph의 실행 상태와 장기 메모리 |
+| [언어와 프레임워크](languages-frameworks) | 어떤 언어·SDK·런타임을 쓸 것인가? | Pydantic AI 한국어 도구 검색, Pydantic AI 스트림 거절 신호, DBOS 되감기와 실행 이력, ADK A2A 응답 저장, LangGraph 메시지 ID, Responses Tool Runner, Pydantic AI Harness, LangGraph tools 스트림, Univer Worktree와 Compare, A2A Python 클러스터, txtai, LangGraph의 실행 상태와 장기 메모리 |
 
 빈 영역은 검토할 자료가 생기면 채운다. 기존 자료를 읽거나 채택한 것으로 추정해 일괄 등록하지 않는다.
 
@@ -102,6 +103,7 @@ researched: 2026-12-06
 
 | 자료 | 영역 | 읽기 상태 | 다음 질문 |
 | --- | --- | --- | --- |
+| [Pydantic AI 한국어 도구 검색](../에이전트-스킬/pydantic-korean-tool-search-cache) | 언어와 프레임워크 | 읽기 전 | 띄어쓰기 변형도 올바른 도구를 찾고, 검색을 거친 총비용은 줄어드는가? |
 | [FreeHand 문맥 편집과 캐시](../논문-아티클/freehand-context-edit-cache) | 기법 | 읽기 전 | 긴 로그를 처음부터 짧게 보내는 편이 나중에 편집하는 것보다 나은가? |
 | [GraphRAG 입력 토큰 대조](../논문-아티클/graphrag-token-matched-baseline) | 기법 | 읽기 전 | 같은 입력 길이에서도 시점·순서 질문에 그래프가 도움이 되는가? |
 | [RHWP 부분 PDF와 원본 쪽](../RAG-검색-문서/rhwp-pdf-partial-page-map) | 도구 | 읽기 전 | 누락된 쪽은 다시 렌더링하고 보이지만 텍스트가 없는 쪽만 OCR로 보내는가? |
@@ -163,6 +165,8 @@ researched: 2026-12-06
 구체적 위험이나 요구 충돌 때문에 신규 적용을 보류하는 선택. 현재 등록된 항목은 없다.
 
 ## 결정 이력
+
+- **2026-12-07**: Pydantic AI 한국어 도구 검색를 Languages and frameworks / Assess에 등록했다. 발행 릴리스·병합 코드와 공급자 문서를 확인했다. 직접 실행하지 않았고 읽기 상태는 읽기 전이다.
 
 - **2026-12-06**: FreeHand 문맥 편집과 캐시 항목을 Techniques / Assess에 등록했다. 공개 논문, 실행 루프 및 가정 기반 비용 예시를 확인했으며 벤치마크 재현은 하지 않았다. 읽기 상태는 읽기 전이다.
 - **2026-12-05**: GraphRAG 입력 토큰 대조 항목을 Techniques / Assess에 등록했다. 논문 v4의 입력 길이 대조를 검토했으며 재현은 하지 않았다. 읽기 상태는 읽기 전이다.

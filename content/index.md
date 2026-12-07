@@ -133,6 +133,7 @@ AI 기술 조사와 직접 수행한 연구를 주제별로 모았습니다.
 
 에이전트 런타임, 도구 실행, 스킬과 개발 워크플로.
 
+- [[에이전트-스킬/pydantic-korean-tool-search-cache|Pydantic AI: 한국어 도구 검색과 캐시를 따로 보기]]
 - [[에이전트-스킬/agents-cli-telemetry-artifact-storage|Google Agents CLI: 트레이스에 본문이 없어도 프롬프트는 남을 수 있다]]
 - [[에이전트-스킬/pydantic-stream-rejection-boundary|Pydantic AI: 이미 흘러간 답변을 거절하고 다시 시작할 때]]
 - [[에이전트-스킬/dbos-rewind-attempt-stream|DBOS: 작업을 되감아도 이전 스트림은 남는다]]

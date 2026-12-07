@@ -3,7 +3,7 @@ title: 기술 레이더 언어와 프레임워크
 type: radar-quadrant
 radar_quadrant: Languages and frameworks
 tags: [technology-radar]
-researched: 2026-12-03
+researched: 2026-12-07
 ---
 
 # 언어와 프레임워크
@@ -21,6 +21,15 @@ researched: 2026-12-03
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [Pydantic AI 한국어 도구 검색](../에이전트-스킬/pydantic-korean-tool-search-cache)
+
+한글 단어 매칭과 도구 공개 후 캐시 비용은 별도로 판단.
+
+- **수집일**: 2026-12-07 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 릴리스·병합 코드·공식 문서 검토. 실행하지 않음
+- **다음 질문**: 띄어쓰기 변형도 올바른 도구를 찾고, 검색을 거친 총비용은 줄어드는가?
 
 ### [Pydantic AI 스트림 거절 신호](../에이전트-스킬/pydantic-stream-rejection-boundary)
 
