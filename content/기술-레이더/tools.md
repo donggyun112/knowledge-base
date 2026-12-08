@@ -3,7 +3,7 @@ title: 기술 레이더 도구
 type: radar-quadrant
 radar_quadrant: Tools
 tags: [technology-radar]
-researched: 2026-12-04
+researched: 2026-12-08
 ---
 
 # 도구
@@ -21,6 +21,15 @@ researched: 2026-12-04
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [Kordoc 삭제 표와 검색 근거](../RAG-검색-문서/kordoc-tracked-deleted-tables)
+
+원본이 그대로여도 파서를 바꾸면 검색 근거가 달라진다.
+
+- **수집일**: 2026-12-08 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 공개 릴리스·PR 및 태그 소스 검토. 직접 재현하지 않음
+- **다음 질문**: 재파싱 후 예전 표가 검색과 인용에서 빠지는가?
 
 ### [RHWP 부분 PDF와 원본 쪽](../RAG-검색-문서/rhwp-pdf-partial-page-map)
 
