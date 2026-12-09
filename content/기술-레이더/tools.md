@@ -3,7 +3,7 @@ title: 기술 레이더 도구
 type: radar-quadrant
 radar_quadrant: Tools
 tags: [technology-radar]
-researched: 2026-12-09
+researched: 2026-12-10
 ---
 
 # 도구
@@ -21,6 +21,15 @@ researched: 2026-12-09
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [OpenMausBot 저장소 비교](../에이전트-스킬/openmausbot-shadow-compare)
+
+복구 전에 JSON과 SQLite를 비교해 누락과 화면 정렬 오류를 찾는다.
+
+- **수집일**: 2026-12-10 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 공개 릴리스·태그 코드·테스트 검토. 직접 재현하지 않음
+- **다음 질문**: 복구 전 목록 불일치와 전환 차단이 재구축 뒤에도 기록되는가?
 
 ### [AutoRAG 중복 파싱 경로 제거](../RAG-검색-문서/autorag-jikji-removal)
 
