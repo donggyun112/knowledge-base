@@ -3,7 +3,7 @@ title: 기술 레이더 도구
 type: radar-quadrant
 radar_quadrant: Tools
 tags: [technology-radar]
-researched: 2026-12-08
+researched: 2026-12-09
 ---
 
 # 도구
@@ -21,6 +21,15 @@ researched: 2026-12-08
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [AutoRAG 중복 파싱 경로 제거](../RAG-검색-문서/autorag-jikji-removal)
+
+벡터·희소 검색은 유지하고 같은 문서를 두 번 읽는 경로를 제거했다.
+
+- **수집일**: 2026-12-09 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 공개 릴리스·PR·이슈 검토. 직접 재현하지 않음
+- **다음 질문**: 보조 경로를 빼면 어떤 근거와 답변이 실제로 달라지는가?
 
 ### [Kordoc 삭제 표와 검색 근거](../RAG-검색-문서/kordoc-tracked-deleted-tables)
 
