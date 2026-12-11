@@ -3,7 +3,7 @@ title: 기술 레이더 플랫폼
 type: radar-quadrant
 radar_quadrant: Platforms
 tags: [technology-radar]
-researched: 2026-11-29
+researched: 2026-12-11
 ---
 
 # 플랫폼
@@ -21,6 +21,15 @@ researched: 2026-11-29
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [Claude Managed Agents 도구 승인](../에이전트-스킬/claude-managed-custom-tool-approval)
+
+도구 호출 승인과 실제 쓰기 전의 권한·버전 확인을 구분한다.
+
+- **수집일**: 2026-12-11 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 공식 릴리스와 API 문서 검토. 직접 실행하지 않음
+- **다음 질문**: 승인한 호출이 실제로 어떤 버전을 게시했는지 무엇으로 확인할 것인가?
 
 ### [샌드박스 상태 복구](../LLM-추론-인프라/sandbox-persistence-boundaries)
 

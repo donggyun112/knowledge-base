@@ -135,6 +135,7 @@ AI 기술 조사와 직접 수행한 연구를 주제별로 모았습니다.
 
 에이전트 런타임, 도구 실행, 스킬과 개발 워크플로.
 
+- [[에이전트-스킬/claude-managed-custom-tool-approval|Claude Managed Agents: 도구 승인이 곧 실행 허가는 아니다]]
 - [[에이전트-스킬/openmausbot-shadow-compare|OpenMausBot: 저장소를 고치기 전에 두 기록을 비교한다]]
 
 - [[에이전트-스킬/pydantic-korean-tool-search-cache|Pydantic AI: 한국어 도구 검색과 캐시를 따로 보기]]
