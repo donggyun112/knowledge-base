@@ -3,7 +3,7 @@ title: 기술 레이더 플랫폼
 type: radar-quadrant
 radar_quadrant: Platforms
 tags: [technology-radar]
-researched: 2026-12-11
+researched: 2026-12-12
 ---
 
 # 플랫폼
@@ -21,6 +21,15 @@ researched: 2026-12-11
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [Gemini Interactions 도구 검색](../에이전트-스킬/gemini-interactions-tool-retrieval)
+
+전체 함수 정의를 보내되 처음부터 모델에 전부 보여주지는 않는다.
+
+- **수집일**: 2026-12-12 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: Google Cloud 공식 문서와 사용량 예시 검토. API 미호출
+- **다음 질문**: 도구를 실제로 검색한 턴과 후속 턴을 합쳐도 비용이 줄어드는가?
 
 ### [Claude Managed Agents 도구 승인](../에이전트-스킬/claude-managed-custom-tool-approval)
 
