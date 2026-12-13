@@ -3,7 +3,7 @@ title: 기술 레이더 기법
 type: radar-quadrant
 radar_quadrant: Techniques
 tags: [technology-radar]
-researched: 2026-12-06
+researched: 2026-12-14
 ---
 
 # 기법
@@ -21,6 +21,15 @@ researched: 2026-12-06
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [RAG 추가 검색의 이득과 손실](../RAG-검색-문서/selective-hybrid-evidence-gain)
+
+추가 검색이 새로 찾은 근거와 기존에 찾았지만 잃은 근거를 질문별로 비교한다.
+
+- **수집일**: 2026-12-14 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 논문 v1 본문과 표 검토. 검색·생성 재현은 하지 않음
+- **다음 질문**: 후보부터 답변까지 필요한 근거가 모두 남는가?
 
 ### [FreeHand 문맥 편집과 캐시](../논문-아티클/freehand-context-edit-cache)
 
