@@ -3,7 +3,7 @@ title: 기술 레이더 플랫폼
 type: radar-quadrant
 radar_quadrant: Platforms
 tags: [technology-radar]
-researched: 2026-12-12
+researched: 2026-12-13
 ---
 
 # 플랫폼
@@ -21,6 +21,15 @@ researched: 2026-12-12
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [Kubernetes Agent Sandbox 웜 풀](../LLM-추론-인프라/agent-sandbox-warm-pool-latency)
+
+API 쓰기 충돌 감소와 지속 부하 지연 개선은 별개다.
+
+- **수집일**: 2026-12-13 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 공식 태그 문서와 벤치마크 검토. 클러스터에서 재현하지 않음
+- **다음 질문**: 워커와 요청 패턴이 같을 때 첫 명령 성공률과 지연이 개선되는가?
 
 ### [Gemini Interactions 도구 검색](../에이전트-스킬/gemini-interactions-tool-retrieval)
 
