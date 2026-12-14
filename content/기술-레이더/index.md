@@ -2,7 +2,7 @@
 title: 기술 레이더
 type: radar
 tags: [technology-radar]
-researched: 2026-12-14
+researched: 2026-12-15
 ---
 
 # 기술 레이더
@@ -17,6 +17,7 @@ researched: 2026-12-14
 
 | 수집일 | 자료 | 살펴볼 점 |
 | --- | --- | --- |
+| 2026-12-15 | [ADK 평가 케이스 격리](../에이전트-스킬/adk-eval-case-isolation) | 실행 순서를 뒤집어 앞 케이스의 상태가 결과에 섞이는지 확인 |
 | 2026-12-14 | [RAG 추가 검색의 이득과 손실](../RAG-검색-문서/selective-hybrid-evidence-gain) | 평균 적중률이 같아도 살린 질문과 놓친 질문을 각각 확인 |
 | 2026-12-13 | [Kubernetes Agent Sandbox 웜 풀](../LLM-추론-인프라/agent-sandbox-warm-pool-latency) | 요청이 몰릴 때와 계속 들어올 때의 지연을 따로 비교 |
 | 2026-12-12 | [Gemini Interactions 도구 검색](../에이전트-스킬/gemini-interactions-tool-retrieval) | 요청 크기, 검색 입력 토큰, 후속 턴 비용을 구분 |
@@ -88,7 +89,7 @@ researched: 2026-12-14
 | [기법](techniques) | 어떤 평가·설계·복구 방식을 쓸 것인가? | RAG 추가 검색의 이득과 손실, FreeHand 문맥 편집과 캐시, GraphRAG 입력 토큰 대조, 공유 메모리의 검색 노출, heard-bench 이중언어 검색, PerMem-Bench v2, NAVER Care AI, Nod 요청–작업 연결, Safe Personal RSI, 토스 SNAP, Dify 도구 호출 ID, MCP Skills, 한국어 표 OCR, 큰 표의 QA, 실행 중 지시 변경, OpticalRAG, MCP Tasks, 에이전트 평가 설계, 재시도 예산과 지터, A2A 작업 수명주기, Context as Infrastructure, ParetoSaddler, 멱등 API 재시도, MCP 보안 경계, Decision Gate, 임베딩 모델 병합 |
 | [플랫폼](platforms) | 어떤 실행·격리·배포 환경을 쓸 것인가? | Kubernetes Agent Sandbox 웜 풀, Gemini Interactions 도구 검색, Claude Managed Agents 도구 승인, 샌드박스 상태 복구, OpenRouter 관리 키, gVisor 보안 경계, 샌드박스의 파일과 네트워크 경계 |
 | [도구](tools) | 어떤 개발·평가·운영 도구를 쓸 것인가? | OpenMausBot 저장소 비교, AutoRAG 중복 파싱 경로 제거, RHWP 부분 PDF와 원본 쪽, Google Agents CLI 로그와 파일 보존, RHWP 셀별 승인과 저장, AutoRAG 파싱본 검색, OpenSearch 하이브리드 필터, Docling PDF 페이지 무결성, Miroir, pgvector 필터 검색, LLM Architecture Gallery, DSH Superagent, stack-diagram, Agent Desktop, Lightpanda |
-| [언어와 프레임워크](languages-frameworks) | 어떤 언어·SDK·런타임을 쓸 것인가? | Pydantic AI 한국어 도구 검색, Pydantic AI 스트림 거절 신호, DBOS 되감기와 실행 이력, ADK A2A 응답 저장, LangGraph 메시지 ID, Responses Tool Runner, Pydantic AI Harness, LangGraph tools 스트림, Univer Worktree와 Compare, A2A Python 클러스터, txtai, LangGraph의 실행 상태와 장기 메모리 |
+| [언어와 프레임워크](languages-frameworks) | 어떤 언어·SDK·런타임을 쓸 것인가? | ADK 평가 케이스 격리, Pydantic AI 한국어 도구 검색, Pydantic AI 스트림 거절 신호, DBOS 되감기와 실행 이력, ADK A2A 응답 저장, LangGraph 메시지 ID, Responses Tool Runner, Pydantic AI Harness, LangGraph tools 스트림, Univer Worktree와 Compare, A2A Python 클러스터, txtai, LangGraph의 실행 상태와 장기 메모리 |
 
 빈 영역은 검토할 자료가 생기면 채운다. 기존 자료를 읽거나 채택한 것으로 추정해 일괄 등록하지 않는다.
 
@@ -110,6 +111,7 @@ researched: 2026-12-14
 
 | 자료 | 영역 | 읽기 상태 | 다음 질문 |
 | --- | --- | --- | --- |
+| [ADK 평가 케이스 격리](../에이전트-스킬/adk-eval-case-isolation) | 언어와 프레임워크 | 읽기 전 | 같은 두 케이스의 실행 순서를 바꿔도 점수와 인용이 같은가? |
 | [RAG 추가 검색의 이득과 손실](../RAG-검색-문서/selective-hybrid-evidence-gain) | 기법 | 읽기 전 | 후보부터 답변까지 필요한 근거가 모두 남는가? |
 | [Kubernetes Agent Sandbox 웜 풀](../LLM-추론-인프라/agent-sandbox-warm-pool-latency) | 플랫폼 | 읽기 전 | 워커와 요청 패턴이 같을 때 첫 명령 성공률과 지연이 개선되는가? |
 | [Gemini Interactions 도구 검색](../에이전트-스킬/gemini-interactions-tool-retrieval) | 플랫폼 | 읽기 전 | 도구를 실제로 검색한 턴과 후속 턴을 합쳐도 비용이 줄어드는가? |

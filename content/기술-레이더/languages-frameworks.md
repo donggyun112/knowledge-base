@@ -3,7 +3,7 @@ title: 기술 레이더 언어와 프레임워크
 type: radar-quadrant
 radar_quadrant: Languages and frameworks
 tags: [technology-radar]
-researched: 2026-12-07
+researched: 2026-12-15
 ---
 
 # 언어와 프레임워크
@@ -21,6 +21,15 @@ researched: 2026-12-07
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [ADK 평가 케이스 격리](../에이전트-스킬/adk-eval-case-isolation)
+
+이전 평가 케이스에 남은 도구 상태가 다음 결과에 영향을 주는지 살펴본다.
+
+- **수집일**: 2026-12-15 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 공개 이슈·태그 소스·미병합 PR 검토. 실행하지 않음
+- **다음 질문**: 같은 두 케이스의 실행 순서를 바꿔도 점수와 인용이 같은가?
 
 ### [Pydantic AI 한국어 도구 검색](../에이전트-스킬/pydantic-korean-tool-search-cache)
 
