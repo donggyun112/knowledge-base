@@ -3,7 +3,7 @@ title: 기술 레이더 언어와 프레임워크
 type: radar-quadrant
 radar_quadrant: Languages and frameworks
 tags: [technology-radar]
-researched: 2026-12-15
+researched: 2026-12-16
 ---
 
 # 언어와 프레임워크
@@ -21,6 +21,15 @@ researched: 2026-12-15
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [DeepSeek Responses와 대화 이력](../에이전트-스킬/deepseek-responses-stateless-history)
+
+DeepSeek는 이전 응답 ID만 받아서는 대화를 복원하지 않는다.
+
+- **수집일**: 2026-12-16 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 공식 API 문서와 Pydantic AI 태그 가이드 검토. API 미호출
+- **다음 질문**: 두 번째 요청에 이전 도구 결과와 호출 ID가 그대로 남는가?
 
 ### [ADK 평가 케이스 격리](../에이전트-스킬/adk-eval-case-isolation)
 
