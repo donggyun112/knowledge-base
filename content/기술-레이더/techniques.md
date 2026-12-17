@@ -3,7 +3,7 @@ title: 기술 레이더 기법
 type: radar-quadrant
 radar_quadrant: Techniques
 tags: [technology-radar]
-researched: 2026-12-14
+researched: 2026-12-17
 ---
 
 # 기법
@@ -21,6 +21,15 @@ researched: 2026-12-14
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [비전 RAG 페이지 검색](../RAG-검색-문서/vision-first-rag-page-retrieval)
+
+페이지 이미지 검색과 표의 셀 판독을 분리해 평가한다.
+
+- **수집일**: 2026-12-17 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 공개 구현·모델 카드 정적 검토. 재현 없음
+- **다음 질문**: 정답 페이지를 고정했을 때 이미지 경로가 행·열 인용을 개선하는가?
 
 ### [RAG 추가 검색의 이득과 손실](../RAG-검색-문서/selective-hybrid-evidence-gain)
 

@@ -99,6 +99,7 @@ AI 기술 조사와 직접 수행한 연구를 주제별로 모았습니다.
 
 희소·벡터·그래프 검색, 문서 색인과 파싱, 검색 품질 평가.
 
+- [[RAG-검색-문서/vision-first-rag-page-retrieval|비전 RAG: 페이지를 찾는 것과 표의 셀을 읽는 것은 다르다]]
 - [[RAG-검색-문서/selective-hybrid-evidence-gain|RAG: 추가 검색은 어떤 질문을 살리고 놓치는가]]
 - [[RAG-검색-문서/autorag-jikji-removal|AutoRAG: 중복 파싱 경로를 빼도 필요한 근거를 찾는가]]
 - [[RAG-검색-문서/kordoc-tracked-deleted-tables|Kordoc: 삭제된 표가 검색 근거로 남는지 확인하기]]
