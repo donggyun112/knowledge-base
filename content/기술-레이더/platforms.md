@@ -3,7 +3,7 @@ title: 기술 레이더 플랫폼
 type: radar-quadrant
 radar_quadrant: Platforms
 tags: [technology-radar]
-researched: 2026-12-18
+researched: 2026-12-19
 ---
 
 # 플랫폼
@@ -21,6 +21,15 @@ researched: 2026-12-18
 현재 등록된 항목이 없다.
 
 ## Assess
+### [GPT-Live-1.2 영상과 위임](../LLM-추론-인프라/gpt-live-video-delegation)
+
+Live 모델은 연속 영상을 받지만, 위임 백엔드에는 영상 트랙이 전달되지 않는다.
+
+- **수집일**: 2026-12-19 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 공식 발표와 위임 문서 대조. API 미호출
+- **다음 질문**: 새 화면을 알아차린 시점과 대기 동작을 취소한 시점은 얼마나 다른가?
+
 ### [Eidolon 데스크톱 분기](../LLM-추론-인프라/eidolon-desktop-fork)
 
 검증 전에는 복제된 데스크톱에서만 후보를 실행한다.

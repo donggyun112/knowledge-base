@@ -211,6 +211,7 @@ AI 기술 조사와 직접 수행한 연구를 주제별로 모았습니다.
 
 모델 구조, 로컬 추론, 서빙과 격리·운영 사례.
 
+- [[LLM-추론-인프라/gpt-live-video-delegation|GPT-Live-1.2: 실시간 영상과 위임된 작업의 경계]]
 - [[LLM-추론-인프라/eidolon-desktop-fork|Eidolon: GUI 명령을 복제 데스크톱에서 먼저 실행하기]]
 - [[LLM-추론-인프라/agent-sandbox-warm-pool-latency|Kubernetes Agent Sandbox: 충돌이 줄어도 지속 부하는 느려질 수 있다]]
 - [[LLM-추론-인프라/sandbox-persistence-boundaries|샌드박스 상태 복구 — 디스크·메모리·외부 효과의 경계]]

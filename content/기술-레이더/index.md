@@ -2,7 +2,7 @@
 title: 기술 레이더
 type: radar
 tags: [technology-radar]
-researched: 2026-12-18
+researched: 2026-12-19
 ---
 
 # 기술 레이더
@@ -17,7 +17,9 @@ researched: 2026-12-18
 
 | 수집일 | 자료 | 살펴볼 점 |
 | --- | --- | --- |
-| 2026-12-18 | [Eidolon 데스크톱 분기](../LLM-추론-인프라/eidolon-desktop-fork) | 검증 전 실행은 격리된 복제본에만 적용 |
+| 2026-12-19 | [GPT-Live-1.2 영상과 위임](../LLM-추론-인프라/gpt-live-video-delegation) | Live 영상과 위임 작업에 넘어가는 최대 8장의 차이 |
+| 2026-12-18 | [GPT-Live-1.2 영상과 위임](../LLM-추론-인프라/gpt-live-video-delegation) | 플랫폼 | 읽기 전 | 새 화면을 알아차린 시점과 대기 동작을 취소한 시점은 얼마나 다른가? |
+| [Eidolon 데스크톱 분기](../LLM-추론-인프라/eidolon-desktop-fork) | 검증 전 실행은 격리된 복제본에만 적용 |
 | 2026-12-17 | [비전 RAG 페이지 검색](../RAG-검색-문서/vision-first-rag-page-retrieval) | 맞는 페이지 검색과 정확한 표의 셀 인용을 따로 평가 |
 | 2026-12-16 | [DeepSeek Responses와 대화 이력](../에이전트-스킬/deepseek-responses-stateless-history) | 응답 ID만 보내지 않고 이전 도구 결과를 함께 보내는지 확인 |
 | 2026-12-15 | [ADK 평가 케이스 격리](../에이전트-스킬/adk-eval-case-isolation) | 실행 순서를 뒤집어 앞 케이스의 상태가 결과에 섞이는지 확인 |
@@ -90,7 +92,7 @@ researched: 2026-12-18
 | 영역 | 다루는 질문 | 현재 등록 |
 | --- | --- | --- |
 | [기법](techniques) | 어떤 평가·설계·복구 방식을 쓸 것인가? | 비전 RAG 페이지 검색, RAG 추가 검색의 이득과 손실, FreeHand 문맥 편집과 캐시, GraphRAG 입력 토큰 대조, 공유 메모리의 검색 노출, heard-bench 이중언어 검색, PerMem-Bench v2, NAVER Care AI, Nod 요청–작업 연결, Safe Personal RSI, 토스 SNAP, Dify 도구 호출 ID, MCP Skills, 한국어 표 OCR, 큰 표의 QA, 실행 중 지시 변경, OpticalRAG, MCP Tasks, 에이전트 평가 설계, 재시도 예산과 지터, A2A 작업 수명주기, Context as Infrastructure, ParetoSaddler, 멱등 API 재시도, MCP 보안 경계, Decision Gate, 임베딩 모델 병합 |
-| [플랫폼](platforms) | 어떤 실행·격리·배포 환경을 쓸 것인가? | Eidolon 데스크톱 분기, Kubernetes Agent Sandbox 웜 풀, Gemini Interactions 도구 검색, Claude Managed Agents 도구 승인, 샌드박스 상태 복구, OpenRouter 관리 키, gVisor 보안 경계, 샌드박스의 파일과 네트워크 경계 |
+| [플랫폼](platforms) | 어떤 실행·격리·배포 환경을 쓸 것인가? | GPT-Live-1.2 영상과 위임, Eidolon 데스크톱 분기, Kubernetes Agent Sandbox 웜 풀, Gemini Interactions 도구 검색, Claude Managed Agents 도구 승인, 샌드박스 상태 복구, OpenRouter 관리 키, gVisor 보안 경계, 샌드박스의 파일과 네트워크 경계 |
 | [도구](tools) | 어떤 개발·평가·운영 도구를 쓸 것인가? | OpenMausBot 저장소 비교, AutoRAG 중복 파싱 경로 제거, RHWP 부분 PDF와 원본 쪽, Google Agents CLI 로그와 파일 보존, RHWP 셀별 승인과 저장, AutoRAG 파싱본 검색, OpenSearch 하이브리드 필터, Docling PDF 페이지 무결성, Miroir, pgvector 필터 검색, LLM Architecture Gallery, DSH Superagent, stack-diagram, Agent Desktop, Lightpanda |
 | [언어와 프레임워크](languages-frameworks) | 어떤 언어·SDK·런타임을 쓸 것인가? | DeepSeek Responses와 대화 이력, ADK 평가 케이스 격리, Pydantic AI 한국어 도구 검색, Pydantic AI 스트림 거절 신호, DBOS 되감기와 실행 이력, ADK A2A 응답 저장, LangGraph 메시지 ID, Responses Tool Runner, Pydantic AI Harness, LangGraph tools 스트림, Univer Worktree와 Compare, A2A Python 클러스터, txtai, LangGraph의 실행 상태와 장기 메모리 |
 
@@ -188,6 +190,7 @@ researched: 2026-12-18
 
 ## 결정 이력
 
+- **2026-12-19**: GPT-Live-1.2 영상과 위임를 Platforms / Assess에 등록했다. 공식 문서를 검토했고 API는 호출하지 않았다. 읽기 전이다.
 - **2026-12-18**: Eidolon 데스크톱 분기를 Platforms / Assess에 등록했다. 공개 논문의 격리 구조와 평가를 확인했다. 직접 재현하지 않았으며 읽기 상태는 읽기 전이다.
 - **2026-12-17**: 비전 RAG 페이지 검색을 Techniques / Assess에 등록했다. 공개 구현과 모델 카드를 검토했으며 직접 실행하지 않았다. 읽기 상태는 읽기 전이다.
 - **2026-12-16**: DeepSeek Responses와 대화 이력를 Languages and frameworks / Assess에 등록했다. 공식 문서와 버전 고정 가이드를 확인했다. API 호출은 하지 않았으며 읽기 상태는 읽기 전이다.
