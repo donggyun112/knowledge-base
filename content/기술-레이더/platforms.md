@@ -3,7 +3,7 @@ title: 기술 레이더 플랫폼
 type: radar-quadrant
 radar_quadrant: Platforms
 tags: [technology-radar]
-researched: 2026-12-13
+researched: 2026-12-18
 ---
 
 # 플랫폼
@@ -21,6 +21,15 @@ researched: 2026-12-13
 현재 등록된 항목이 없다.
 
 ## Assess
+### [Eidolon 데스크톱 분기](../LLM-추론-인프라/eidolon-desktop-fork)
+
+검증 전에는 복제된 데스크톱에서만 후보를 실행한다.
+
+- **수집일**: 2026-12-18 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 논문 본문과 OSWorld 평가 검토. 재현하지 않음
+- **다음 질문**: 후보 생성만 앞당기는 것보다, 격리된 선실행이 얼마나 더 시간을 줄이는가?
+
 
 ### [Kubernetes Agent Sandbox 웜 풀](../LLM-추론-인프라/agent-sandbox-warm-pool-latency)
 
