@@ -3,7 +3,7 @@ title: 기술 레이더 언어와 프레임워크
 type: radar-quadrant
 radar_quadrant: Languages and frameworks
 tags: [technology-radar]
-researched: 2026-12-16
+researched: 2026-12-20
 ---
 
 # 언어와 프레임워크
@@ -21,6 +21,15 @@ researched: 2026-12-16
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [Pydantic AI 오래된 탭 검사](../에이전트-스킬/pydantic-ui-conversation-head)
+
+탭이 마지막으로 본 저장 항목으로 다른 분기에 요청이 붙는 것을 막는다.
+
+- **수집일**: 2026-12-20 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 공식 릴리스와 태그 구현 검토. SDK 미실행
+- **다음 질문**: 같은 대화 ID로 두 탭이 요청할 때 실행 전에 다른 분기를 알아보는가?
 
 ### [DeepSeek Responses와 대화 이력](../에이전트-스킬/deepseek-responses-stateless-history)
 
