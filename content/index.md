@@ -137,6 +137,7 @@ AI 기술 조사와 직접 수행한 연구를 주제별로 모았습니다.
 
 에이전트 런타임, 도구 실행, 스킬과 개발 워크플로.
 
+- [[에이전트-스킬/pax-checkpoint-steering|Pax: 실행 중 입력을 같은 턴에 넣을 때]]
 - [[에이전트-스킬/pydantic-ui-conversation-head|Pydantic AI: 오래된 탭의 요청을 모델 실행 전에 막기]]
 - [[에이전트-스킬/deepseek-responses-stateless-history|DeepSeek Responses: 응답 ID가 있어도 대화가 이어지지 않는 이유]]
 - [[에이전트-스킬/adk-eval-case-isolation|ADK 평가: 케이스 순서가 점수를 바꿀 때]]

@@ -2,7 +2,7 @@
 title: 기술 레이더
 type: radar
 tags: [technology-radar]
-researched: 2026-12-20
+researched: 2026-12-21
 ---
 
 # 기술 레이더
@@ -17,6 +17,7 @@ researched: 2026-12-20
 
 | 수집일 | 자료 | 살펴볼 점 |
 | --- | --- | --- |
+| 2026-12-21 | [Pax 체크포인트 스티어링](../에이전트-스킬/pax-checkpoint-steering) | 같은 턴 수정, 턴 이후 후속 요청, 병렬 실행의 차이 |
 | 2026-12-20 | [Pydantic AI 오래된 탭 검사](../에이전트-스킬/pydantic-ui-conversation-head) | 다른 분기를 보는 탭의 요청을 실행 전에 거절하는 조건 |
 | 2026-12-19 | [GPT-Live-1.2 영상과 위임](../LLM-추론-인프라/gpt-live-video-delegation) | Live 영상과 위임 작업에 넘어가는 최대 8장의 차이 |
 | 2026-12-18 | [Eidolon 데스크톱 분기](../LLM-추론-인프라/eidolon-desktop-fork) | 검증 전 실행은 격리된 복제본에만 적용 |
@@ -116,6 +117,7 @@ researched: 2026-12-20
 
 | 자료 | 영역 | 읽기 상태 | 다음 질문 |
 | --- | --- | --- | --- |
+| [Pax 체크포인트 스티어링](../에이전트-스킬/pax-checkpoint-steering) | 도구 | 읽기 전 | 접수된 입력이 같은 실행의 다음 모델 요청에 실제로 들어갔는가? |
 | [Pydantic AI 오래된 탭 검사](../에이전트-스킬/pydantic-ui-conversation-head) | 언어와 프레임워크 | 읽기 전 | 같은 대화 ID로 두 탭이 요청할 때 실행 전에 다른 분기를 알아보는가? |
 | [GPT-Live-1.2 영상과 위임](../LLM-추론-인프라/gpt-live-video-delegation) | 플랫폼 | 읽기 전 | 새 화면을 알아차린 시점과 대기 동작을 취소한 시점은 얼마나 다른가? |
 | [Eidolon 데스크톱 분기](../LLM-추론-인프라/eidolon-desktop-fork) | 플랫폼 | 읽기 전 | 후보 생성만 앞당기는 것보다, 격리된 선실행이 얼마나 더 시간을 줄이는가? |

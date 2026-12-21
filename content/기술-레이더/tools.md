@@ -3,7 +3,7 @@ title: 기술 레이더 도구
 type: radar-quadrant
 radar_quadrant: Tools
 tags: [technology-radar]
-researched: 2026-12-10
+researched: 2026-12-21
 ---
 
 # 도구
@@ -21,6 +21,15 @@ researched: 2026-12-10
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [Pax 체크포인트 스티어링](../에이전트-스킬/pax-checkpoint-steering)
+
+같은 턴의 다음 모델 요청에 넣는 입력과 턴 이후 후속 요청을 구분한다.
+
+- **수집일**: 2026-12-21 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 병합 PR, 릴리스, 공개 패키지 대조. CLI 미실행
+- **다음 질문**: 접수된 입력이 같은 실행의 다음 모델 요청에 실제로 들어갔는가?
 
 ### [OpenMausBot 저장소 비교](../에이전트-스킬/openmausbot-shadow-compare)
 
