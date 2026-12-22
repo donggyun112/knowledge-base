@@ -137,6 +137,7 @@ AI 기술 조사와 직접 수행한 연구를 주제별로 모았습니다.
 
 에이전트 런타임, 도구 실행, 스킬과 개발 워크플로.
 
+- [[에이전트-스킬/pydantic-step-persistence-replay|Pydantic StepPersistence: 실패 기록을 바꾸면 재생도 달라진다]]
 - [[에이전트-스킬/pax-checkpoint-steering|Pax: 실행 중 입력을 같은 턴에 넣을 때]]
 - [[에이전트-스킬/pydantic-ui-conversation-head|Pydantic AI: 오래된 탭의 요청을 모델 실행 전에 막기]]
 - [[에이전트-스킬/deepseek-responses-stateless-history|DeepSeek Responses: 응답 ID가 있어도 대화가 이어지지 않는 이유]]
@@ -213,6 +214,7 @@ AI 기술 조사와 직접 수행한 연구를 주제별로 모았습니다.
 
 모델 구조, 로컬 추론, 서빙과 격리·운영 사례.
 
+- [[LLM-추론-인프라/yandex-ats-recovery-boundaries|Yandex ATS: 에이전트 전송을 빠르게 하면서 바뀐 복구 보장]]
 - [[LLM-추론-인프라/gpt-live-video-delegation|GPT-Live-1.2: 실시간 영상과 위임된 작업의 경계]]
 - [[LLM-추론-인프라/eidolon-desktop-fork|Eidolon: GUI 명령을 복제 데스크톱에서 먼저 실행하기]]
 - [[LLM-추론-인프라/agent-sandbox-warm-pool-latency|Kubernetes Agent Sandbox: 충돌이 줄어도 지속 부하는 느려질 수 있다]]

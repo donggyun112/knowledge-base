@@ -3,7 +3,7 @@ title: 기술 레이더 플랫폼
 type: radar-quadrant
 radar_quadrant: Platforms
 tags: [technology-radar]
-researched: 2026-12-19
+researched: 2026-12-22
 ---
 
 # 플랫폼
@@ -21,6 +21,15 @@ researched: 2026-12-19
 현재 등록된 항목이 없다.
 
 ## Assess
+### [Yandex ATS 전송과 복구](../LLM-추론-인프라/yandex-ats-recovery-boundaries)
+
+에이전트 통신 규약은 유지했지만 캐시 유실 때의 재시작 조건도 봐야 한다.
+
+- **수집일**: 2026-12-22 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 개발팀 기술 글과 간이 측정 조건 검토. 재현하지 않음
+- **다음 질문**: 복구 조건을 동일하게 맞춰도 전송 지연이 줄어드는가?
+
 ### [GPT-Live-1.2 영상과 위임](../LLM-추론-인프라/gpt-live-video-delegation)
 
 Live 모델은 연속 영상을 받지만, 위임 백엔드에는 영상 트랙이 전달되지 않는다.

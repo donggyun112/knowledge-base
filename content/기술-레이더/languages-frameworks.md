@@ -3,7 +3,7 @@ title: 기술 레이더 언어와 프레임워크
 type: radar-quadrant
 radar_quadrant: Languages and frameworks
 tags: [technology-radar]
-researched: 2026-12-20
+researched: 2026-12-22
 ---
 
 # 언어와 프레임워크
@@ -21,6 +21,15 @@ researched: 2026-12-20
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [Pydantic 도구 실패 기록과 재생](../에이전트-스킬/pydantic-step-persistence-replay)
+
+실패 상태를 남기는 두 단계가 실행 이력 재생을 바꾼다.
+
+- **수집일**: 2026-12-22 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 공식 PR·가이드 대조. SDK 미실행
+- **다음 질문**: 이전 버전에서 실패가 기록된 실행을 새 버전에서도 재생할 수 있는가?
 
 ### [Pydantic AI 오래된 탭 검사](../에이전트-스킬/pydantic-ui-conversation-head)
 
