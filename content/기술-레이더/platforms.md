@@ -3,7 +3,7 @@ title: 기술 레이더 플랫폼
 type: radar-quadrant
 radar_quadrant: Platforms
 tags: [technology-radar]
-researched: 2026-12-22
+researched: 2026-12-23
 ---
 
 # 플랫폼
@@ -21,6 +21,16 @@ researched: 2026-12-22
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [Claude 응답 재개와 도구 실행](../에이전트-스킬/claude-resumable-tool-dispatch)
+
+하나의 모델 턴이 여러 응답으로 나뉘어도 도구 실행의 경계는 유지된다.
+
+- **수집일**: 2026-12-23 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 공식 릴리스 및 API 계약 검토. API 미호출
+- **다음 질문**: 마지막 응답에 도구가 없어도 앞에서 완성된 호출을 한 번만 실행하는가?
+
 ### [Yandex ATS 전송과 복구](../LLM-추론-인프라/yandex-ats-recovery-boundaries)
 
 에이전트 통신 규약은 유지했지만 캐시 유실 때의 재시작 조건도 봐야 한다.

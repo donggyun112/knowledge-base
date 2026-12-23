@@ -2,7 +2,7 @@
 title: 기술 레이더
 type: radar
 tags: [technology-radar]
-researched: 2026-12-22
+researched: 2026-12-23
 ---
 
 # 기술 레이더
@@ -17,6 +17,9 @@ researched: 2026-12-22
 
 | 수집일 | 자료 | 살펴볼 점 |
 | --- | --- | --- |
+| 2026-12-23 | [Claude 응답 재개와 도구 실행](../에이전트-스킬/claude-resumable-tool-dispatch) | 마지막 응답에 도구가 없어도 앞에서 완성된 호출을 한 번만 실행하는가? |
+| 2026-12-23 | [Kordoc 쪽 번호와 인용](../RAG-검색-문서/kordoc-pagination-provenance) | 임베딩 입력이 동일해도 인용 위치를 다시 검증하는가? |
+| 2026-12-23 | [Pydantic 백그라운드 도구 추적](../에이전트-스킬/pydantic-background-tool-telemetry) | 트레이스가 누락돼도 외부 작업과 저장된 결과의 판정이 유지되는가? |
 | 2026-12-22 | [Pydantic 도구 실패 기록과 재생](../에이전트-스킬/pydantic-step-persistence-replay) | 이전 버전에서 실패가 기록된 실행을 새 버전에서도 재생할 수 있는가? |
 | 2026-12-22 | [Yandex ATS 전송과 복구](../LLM-추론-인프라/yandex-ats-recovery-boundaries) | 복구 조건을 동일하게 맞춰도 전송 지연이 줄어드는가? |
 | 2026-12-21 | [Pax 체크포인트 스티어링](../에이전트-스킬/pax-checkpoint-steering) | 같은 턴 수정, 턴 이후 후속 요청, 병렬 실행의 차이 |
@@ -95,9 +98,9 @@ researched: 2026-12-22
 | 영역 | 다루는 질문 | 현재 등록 |
 | --- | --- | --- |
 | [기법](techniques) | 어떤 평가·설계·복구 방식을 쓸 것인가? | 비전 RAG 페이지 검색, RAG 추가 검색의 이득과 손실, FreeHand 문맥 편집과 캐시, GraphRAG 입력 토큰 대조, 공유 메모리의 검색 노출, heard-bench 이중언어 검색, PerMem-Bench v2, NAVER Care AI, Nod 요청–작업 연결, Safe Personal RSI, 토스 SNAP, Dify 도구 호출 ID, MCP Skills, 한국어 표 OCR, 큰 표의 QA, 실행 중 지시 변경, OpticalRAG, MCP Tasks, 에이전트 평가 설계, 재시도 예산과 지터, A2A 작업 수명주기, Context as Infrastructure, ParetoSaddler, 멱등 API 재시도, MCP 보안 경계, Decision Gate, 임베딩 모델 병합 |
-| [플랫폼](platforms) | 어떤 실행·격리·배포 환경을 쓸 것인가? | Yandex ATS 전송과 복구, GPT-Live-1.2 영상과 위임, Eidolon 데스크톱 분기, Kubernetes Agent Sandbox 웜 풀, Gemini Interactions 도구 검색, Claude Managed Agents 도구 승인, 샌드박스 상태 복구, OpenRouter 관리 키, gVisor 보안 경계, 샌드박스의 파일과 네트워크 경계 |
-| [도구](tools) | 어떤 개발·평가·운영 도구를 쓸 것인가? | OpenMausBot 저장소 비교, AutoRAG 중복 파싱 경로 제거, RHWP 부분 PDF와 원본 쪽, Google Agents CLI 로그와 파일 보존, RHWP 셀별 승인과 저장, AutoRAG 파싱본 검색, OpenSearch 하이브리드 필터, Docling PDF 페이지 무결성, Miroir, pgvector 필터 검색, LLM Architecture Gallery, DSH Superagent, stack-diagram, Agent Desktop, Lightpanda |
-| [언어와 프레임워크](languages-frameworks) | 어떤 언어·SDK·런타임을 쓸 것인가? | Pydantic 도구 실패 기록과 재생, Pydantic AI 오래된 탭 검사, DeepSeek Responses와 대화 이력, ADK 평가 케이스 격리, Pydantic AI 한국어 도구 검색, Pydantic AI 스트림 거절 신호, DBOS 되감기와 실행 이력, ADK A2A 응답 저장, LangGraph 메시지 ID, Responses Tool Runner, Pydantic AI Harness, LangGraph tools 스트림, Univer Worktree와 Compare, A2A Python 클러스터, txtai, LangGraph의 실행 상태와 장기 메모리 |
+| [플랫폼](platforms) | 어떤 실행·격리·배포 환경을 쓸 것인가? | Claude 응답 재개와 도구 실행, Yandex ATS 전송과 복구, GPT-Live-1.2 영상과 위임, Eidolon 데스크톱 분기, Kubernetes Agent Sandbox 웜 풀, Gemini Interactions 도구 검색, Claude Managed Agents 도구 승인, 샌드박스 상태 복구, OpenRouter 관리 키, gVisor 보안 경계, 샌드박스의 파일과 네트워크 경계 |
+| [도구](tools) | 어떤 개발·평가·운영 도구를 쓸 것인가? | Kordoc 쪽 번호와 인용, OpenMausBot 저장소 비교, AutoRAG 중복 파싱 경로 제거, RHWP 부분 PDF와 원본 쪽, Google Agents CLI 로그와 파일 보존, RHWP 셀별 승인과 저장, AutoRAG 파싱본 검색, OpenSearch 하이브리드 필터, Docling PDF 페이지 무결성, Miroir, pgvector 필터 검색, LLM Architecture Gallery, DSH Superagent, stack-diagram, Agent Desktop, Lightpanda |
+| [언어와 프레임워크](languages-frameworks) | 어떤 언어·SDK·런타임을 쓸 것인가? | Pydantic 백그라운드 도구 추적, Pydantic 도구 실패 기록과 재생, Pydantic AI 오래된 탭 검사, DeepSeek Responses와 대화 이력, ADK 평가 케이스 격리, Pydantic AI 한국어 도구 검색, Pydantic AI 스트림 거절 신호, DBOS 되감기와 실행 이력, ADK A2A 응답 저장, LangGraph 메시지 ID, Responses Tool Runner, Pydantic AI Harness, LangGraph tools 스트림, Univer Worktree와 Compare, A2A Python 클러스터, txtai, LangGraph의 실행 상태와 장기 메모리 |
 
 빈 영역은 검토할 자료가 생기면 채운다. 기존 자료를 읽거나 채택한 것으로 추정해 일괄 등록하지 않는다.
 
@@ -119,6 +122,9 @@ researched: 2026-12-22
 
 | 자료 | 영역 | 읽기 상태 | 다음 질문 |
 | --- | --- | --- | --- |
+| [Claude 응답 재개와 도구 실행](../에이전트-스킬/claude-resumable-tool-dispatch) | 플랫폼 | 읽기 전 | 마지막 응답에 도구가 없어도 앞에서 완성된 호출을 한 번만 실행하는가? |
+| [Kordoc 쪽 번호와 인용](../RAG-검색-문서/kordoc-pagination-provenance) | 도구 | 읽기 전 | 임베딩 입력이 동일해도 인용 위치를 다시 검증하는가? |
+| [Pydantic 백그라운드 도구 추적](../에이전트-스킬/pydantic-background-tool-telemetry) | 언어와 프레임워크 | 읽기 전 | 트레이스가 누락돼도 외부 작업과 저장된 결과의 판정이 유지되는가? |
 | [Pydantic 도구 실패 기록과 재생](../에이전트-스킬/pydantic-step-persistence-replay) | 언어와 프레임워크 | 읽기 전 | 이전 버전에서 실패가 기록된 실행을 새 버전에서도 재생할 수 있는가? |
 | [Yandex ATS 전송과 복구](../LLM-추론-인프라/yandex-ats-recovery-boundaries) | 플랫폼 | 읽기 전 | 복구 조건을 동일하게 맞춰도 전송 지연이 줄어드는가? |
 | [Pax 체크포인트 스티어링](../에이전트-스킬/pax-checkpoint-steering) | 도구 | 읽기 전 | 접수된 입력이 같은 실행의 다음 모델 요청에 실제로 들어갔는가? |
@@ -197,6 +203,10 @@ researched: 2026-12-22
 구체적 위험이나 요구 충돌 때문에 신규 적용을 보류하는 선택. 현재 등록된 항목은 없다.
 
 ## 결정 이력
+
+- **2026-12-23**: Claude 응답 재개와 도구 실행을 Platforms / Assess에 등록했다. 공개 1차 자료 검토이며 직접 실행하지 않았다. 읽기 전이다.
+- **2026-12-23**: Kordoc 쪽 번호와 인용을 Tools / Assess에 등록했다. 공개 1차 자료 검토이며 직접 실행하지 않았다. 읽기 전이다.
+- **2026-12-23**: Pydantic 백그라운드 도구 추적을 Languages and frameworks / Assess에 등록했다. 공개 1차 자료 검토이며 직접 실행하지 않았다. 읽기 전이다.
 
 - **2026-12-22**: Pydantic 도구 실패 기록과 재생를 Languages and frameworks / Assess에 등록했다. 외부 자료를 검토했으며 직접 재현하지 않았다. 읽기 전이다.
 - **2026-12-22**: Yandex ATS 전송과 복구를 Platforms / Assess에 등록했다. 외부 자료를 검토했으며 직접 재현하지 않았다. 읽기 전이다.

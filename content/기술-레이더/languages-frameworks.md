@@ -3,7 +3,7 @@ title: 기술 레이더 언어와 프레임워크
 type: radar-quadrant
 radar_quadrant: Languages and frameworks
 tags: [technology-radar]
-researched: 2026-12-22
+researched: 2026-12-23
 ---
 
 # 언어와 프레임워크
@@ -21,6 +21,15 @@ researched: 2026-12-22
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [Pydantic 백그라운드 도구 추적](../에이전트-스킬/pydantic-background-tool-telemetry)
+
+시작 응답의 span과 실제 작업의 span은 서로 다른 수명이다.
+
+- **수집일**: 2026-12-23 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 공개 PR·태그 가이드·OpenTelemetry 문서 검토. SDK 미실행
+- **다음 질문**: 트레이스가 누락돼도 외부 작업과 저장된 결과의 판정이 유지되는가?
 
 ### [Pydantic 도구 실패 기록과 재생](../에이전트-스킬/pydantic-step-persistence-replay)
 

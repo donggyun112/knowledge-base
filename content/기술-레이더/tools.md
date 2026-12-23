@@ -3,7 +3,7 @@ title: 기술 레이더 도구
 type: radar-quadrant
 radar_quadrant: Tools
 tags: [technology-radar]
-researched: 2026-12-21
+researched: 2026-12-23
 ---
 
 # 도구
@@ -21,6 +21,15 @@ researched: 2026-12-21
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [Kordoc 쪽 번호와 인용](../RAG-검색-문서/kordoc-pagination-provenance)
+
+조판 캐시 없는 HWP/HWPX의 기본 페이지 계산 방식이 바뀌었다.
+
+- **수집일**: 2026-12-23 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 공개 릴리스·태그 옵션 문서 검토. 재현하지 않음
+- **다음 질문**: 임베딩 입력이 동일해도 인용 위치를 다시 검증하는가?
 
 ### [Pax 체크포인트 스티어링](../에이전트-스킬/pax-checkpoint-steering)
 

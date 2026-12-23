@@ -97,6 +97,7 @@ AI 기술 조사와 직접 수행한 연구를 주제별로 모았습니다.
 
 ## RAG · 검색 · 문서 처리
 
+- [[RAG-검색-문서/kordoc-pagination-provenance|Kordoc: 글이 같아도 인용하는 페이지는 달라질 수 있다]]
 희소·벡터·그래프 검색, 문서 색인과 파싱, 검색 품질 평가.
 
 - [[RAG-검색-문서/vision-first-rag-page-retrieval|비전 RAG: 페이지를 찾는 것과 표의 셀을 읽는 것은 다르다]]
@@ -135,6 +136,8 @@ AI 기술 조사와 직접 수행한 연구를 주제별로 모았습니다.
 
 ## 에이전트 · 스킬 · 개발 도구
 
+- [[에이전트-스킬/pydantic-background-tool-telemetry|Pydantic AI: 도구 시작 응답과 실제 실행 완료를 따로 추적한다]]
+- [[에이전트-스킬/claude-resumable-tool-dispatch|Claude Resumable Messages: 응답이 끊겨도 도구는 턴 끝에 실행한다]]
 에이전트 런타임, 도구 실행, 스킬과 개발 워크플로.
 
 - [[에이전트-스킬/pydantic-step-persistence-replay|Pydantic StepPersistence: 실패 기록을 바꾸면 재생도 달라진다]]
