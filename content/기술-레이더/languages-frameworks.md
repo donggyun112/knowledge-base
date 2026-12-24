@@ -3,7 +3,7 @@ title: 기술 레이더 언어와 프레임워크
 type: radar-quadrant
 radar_quadrant: Languages and frameworks
 tags: [technology-radar]
-researched: 2026-12-23
+researched: 2026-12-24
 ---
 
 # 언어와 프레임워크
@@ -21,6 +21,15 @@ researched: 2026-12-23
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [DBOS 영속 재시도와 step ID](../에이전트-스킬/dbos-durable-retry-step-ids)
+
+재시도 상한을 바꾸면 후속 step의 식별자가 달라질 수 있다.
+
+- **수집일**: 2026-12-24 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 공식 문서와 3.9.0 태그 소스 검토. SDK 미실행
+- **다음 질문**: 재시도 상한만 변경한 뒤에도 기존 실행의 후속 step을 정확히 재생하는가?
 
 ### [Pydantic 백그라운드 도구 추적](../에이전트-스킬/pydantic-background-tool-telemetry)
 

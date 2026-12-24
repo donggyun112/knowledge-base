@@ -136,6 +136,8 @@ AI 기술 조사와 직접 수행한 연구를 주제별로 모았습니다.
 
 ## 에이전트 · 스킬 · 개발 도구
 
+- [[에이전트-스킬/dbos-durable-retry-step-ids|DBOS Durable Retries: 재시도 설정도 재생 경로를 바꾼다]]
+
 - [[에이전트-스킬/pydantic-background-tool-telemetry|Pydantic AI: 도구 시작 응답과 실제 실행 완료를 따로 추적한다]]
 - [[에이전트-스킬/claude-resumable-tool-dispatch|Claude Resumable Messages: 응답이 끊겨도 도구는 턴 끝에 실행한다]]
 에이전트 런타임, 도구 실행, 스킬과 개발 워크플로.
@@ -245,6 +247,9 @@ AI 기술 조사와 직접 수행한 연구를 주제별로 모았습니다.
 <span id="papers"></span>
 
 ## 논문 · 평가 · 학습 방법
+
+- [[논문-아티클/realtimebench-action-age|RealtimeBench: 모델 응답 속도와 행동이 적용될 때의 나이를 구분한다]]
+- [[논문-아티클/provenance-memory-evidence-budget|실행 출처 기반 메모리 검색: 후보 구성과 그래프 전파를 따로 평가한다]]
 
 메모리·스킬 진화, 신뢰성, 평가 방법과 연구 관점.
 

@@ -3,7 +3,7 @@ title: 기술 레이더 기법
 type: radar-quadrant
 radar_quadrant: Techniques
 tags: [technology-radar]
-researched: 2026-12-17
+researched: 2026-12-24
 ---
 
 # 기법
@@ -21,6 +21,24 @@ researched: 2026-12-17
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [RealtimeBench 행동 나이](../논문-아티클/realtimebench-action-age)
+
+응답 속도와 행동이 환경에 실제 적용되는 시각을 나누어 측정한다.
+
+- **수집일**: 2026-12-24 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 논문 v1 평가 프로토콜·표 검토. 모델·게임 미실행
+- **다음 질문**: 같은 응답 지연에서도 실행 큐 대기에 따라 실제 적용과 오류가 달라지는가?
+
+### [실행 출처 메모리의 근거 예산](../논문-아티클/provenance-memory-evidence-budget)
+
+후보 필드, 단위 조직, 학습된 그래프 전파의 기여를 분리한다.
+
+- **수집일**: 2026-12-24 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 논문 v4 본문·Table 3 검토. 검색·학습 미실행
+- **다음 질문**: 동일한 후보와 예산에서 실제 전달된 원문 근거가 늘어나는가?
 
 ### [비전 RAG 페이지 검색](../RAG-검색-문서/vision-first-rag-page-retrieval)
 
