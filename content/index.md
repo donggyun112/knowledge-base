@@ -97,6 +97,7 @@ AI 기술 조사와 직접 수행한 연구를 주제별로 모았습니다.
 
 ## RAG · 검색 · 문서 처리
 
+- [[RAG-검색-문서/doclayout-evidence-delivery|DocLayout-MM-RAG Bench: 찾은 근거와 모델에 전달한 근거는 다르다]]
 - [[RAG-검색-문서/kordoc-pagination-provenance|Kordoc: 글이 같아도 인용하는 페이지는 달라질 수 있다]]
 희소·벡터·그래프 검색, 문서 색인과 파싱, 검색 품질 평가.
 
@@ -136,6 +137,7 @@ AI 기술 조사와 직접 수행한 연구를 주제별로 모았습니다.
 
 ## 에이전트 · 스킬 · 개발 도구
 
+- [[에이전트-스킬/pydantic-tool-withdrawal-replay|Pydantic AI: 도구가 사라졌을 때 모델 통지와 실행 거절]]
 - [[에이전트-스킬/dbos-durable-retry-step-ids|DBOS Durable Retries: 재시도 설정도 재생 경로를 바꾼다]]
 
 - [[에이전트-스킬/pydantic-background-tool-telemetry|Pydantic AI: 도구 시작 응답과 실제 실행 완료를 따로 추적한다]]

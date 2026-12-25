@@ -3,7 +3,7 @@ title: 기술 레이더 언어와 프레임워크
 type: radar-quadrant
 radar_quadrant: Languages and frameworks
 tags: [technology-radar]
-researched: 2026-12-24
+researched: 2026-12-25
 ---
 
 # 언어와 프레임워크
@@ -21,6 +21,15 @@ researched: 2026-12-24
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [Pydantic 도구 철회와 재생](../에이전트-스킬/pydantic-tool-withdrawal-replay)
+
+도구 철회 이력, 모델 통지, 호출 거절과 영속 재생의 차이를 구분한다.
+
+- **수집일**: 2026-12-25 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: v2.84.0 태그 문서·코드·회귀 테스트 검토. SDK 미실행
+- **다음 질문**: 모델 목록에서 도구를 숨긴 뒤에도 이전 호출을 실제로 차단하는가?
 
 ### [DBOS 영속 재시도와 step ID](../에이전트-스킬/dbos-durable-retry-step-ids)
 

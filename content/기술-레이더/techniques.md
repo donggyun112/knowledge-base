@@ -3,7 +3,7 @@ title: 기술 레이더 기법
 type: radar-quadrant
 radar_quadrant: Techniques
 tags: [technology-radar]
-researched: 2026-12-24
+researched: 2026-12-25
 ---
 
 # 기법
@@ -21,6 +21,15 @@ researched: 2026-12-24
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [DocLayout 근거 전달](../RAG-검색-문서/doclayout-evidence-delivery)
+
+검색 후보의 근거와 실제 모델 문맥의 근거를 같은 참조 요소로 비교한다.
+
+- **수집일**: 2026-12-25 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 논문 v1 본문·표 검토. 검색·생성 미실행
+- **다음 질문**: 찾은 근거 가운데 실제 모델 입력에 남은 근거를 별도 측정하는가?
 
 ### [RealtimeBench 행동 나이](../논문-아티클/realtimebench-action-age)
 
