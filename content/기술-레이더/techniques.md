@@ -3,7 +3,7 @@ title: 기술 레이더 기법
 type: radar-quadrant
 radar_quadrant: Techniques
 tags: [technology-radar]
-researched: 2026-12-25
+researched: 2026-12-26
 ---
 
 # 기법
@@ -21,6 +21,15 @@ researched: 2026-12-25
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [MERIT 메모리와 행동 충돌](../논문-아티클/merit-memory-action-conflict)
+
+동일 검색 결과의 제시 순서가 도구 행동에 영향을 줄 수 있다.
+
+- **수집일**: 2026-12-26 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: 논문 v2 본문·표 검토. 검색·모델 미실행
+- **다음 질문**: 같은 근거를 전달했을 때 실제 도구가 현재 값을 사용하는가?
 
 ### [DocLayout 근거 전달](../RAG-검색-문서/doclayout-evidence-delivery)
 

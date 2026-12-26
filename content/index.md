@@ -137,6 +137,8 @@ AI 기술 조사와 직접 수행한 연구를 주제별로 모았습니다.
 
 ## 에이전트 · 스킬 · 개발 도구
 
+- [[에이전트-스킬/pydantic-sandbox-create-recovery|Pydantic AI: 샌드박스 생성과 참조 저장 사이에서 죽었을 때]]
+- [[에이전트-스킬/adk-pause-parallel-tool-results|ADK: 한 도구가 입력을 기다릴 때 병렬 호출의 결과는 남는가]]
 - [[에이전트-스킬/pydantic-tool-withdrawal-replay|Pydantic AI: 도구가 사라졌을 때 모델 통지와 실행 거절]]
 - [[에이전트-스킬/dbos-durable-retry-step-ids|DBOS Durable Retries: 재시도 설정도 재생 경로를 바꾼다]]
 
@@ -250,6 +252,7 @@ AI 기술 조사와 직접 수행한 연구를 주제별로 모았습니다.
 
 ## 논문 · 평가 · 학습 방법
 
+- [[논문-아티클/merit-memory-action-conflict|MERIT: 최신 기억을 찾아도 행동은 오래된 값을 쓸 수 있다]]
 - [[논문-아티클/realtimebench-action-age|RealtimeBench: 모델 응답 속도와 행동이 적용될 때의 나이를 구분한다]]
 - [[논문-아티클/provenance-memory-evidence-budget|실행 출처 기반 메모리 검색: 후보 구성과 그래프 전파를 따로 평가한다]]
 

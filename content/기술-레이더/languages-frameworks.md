@@ -3,7 +3,7 @@ title: 기술 레이더 언어와 프레임워크
 type: radar-quadrant
 radar_quadrant: Languages and frameworks
 tags: [technology-radar]
-researched: 2026-12-25
+researched: 2026-12-26
 ---
 
 # 언어와 프레임워크
@@ -21,6 +21,24 @@ researched: 2026-12-25
 현재 등록된 항목이 없다.
 
 ## Assess
+
+### [Pydantic 샌드박스 생성 복구](../에이전트-스킬/pydantic-sandbox-create-recovery)
+
+생성 토큰이 재생되어도 환경의 준비와 참조 저장은 별도 검증이 필요하다.
+
+- **수집일**: 2026-12-26 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: v2.82.0 코드·병합 PR 검토. 공급자 미실행
+- **다음 질문**: 생성 성공 후 참조 저장 전 중단하면 새 워커가 같은 자원을 찾는가?
+
+### [ADK 입력 대기와 병렬 호출](../에이전트-스킬/adk-pause-parallel-tool-results)
+
+병렬 호출의 효과 기록과 사용자 입력 대기 공개를 분리한다.
+
+- **수집일**: 2026-12-26 KST
+- **읽기 상태**: 읽기 전
+- **검증 상태**: v2.17.1 소스·미병합 PR 검토. SDK 미실행
+- **다음 질문**: 다른 호출의 결과를 보존하면서 승인 요청을 제때 표시하는가?
 
 ### [Pydantic 도구 철회와 재생](../에이전트-스킬/pydantic-tool-withdrawal-replay)
 
