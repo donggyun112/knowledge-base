@@ -137,6 +137,8 @@ AI 기술 조사와 직접 수행한 연구를 주제별로 모았습니다.
 
 ## 에이전트 · 스킬 · 개발 도구
 
+- [[에이전트-스킬/iamnotskydive|I Am Not Skydive — Real-time Computer Use Agent]]: 실행 중 관측과 판단, 입력 실행의 시간축 분리 실험.
+
 - [[에이전트-스킬/pydantic-sandbox-create-recovery|Pydantic AI: 샌드박스 생성과 참조 저장 사이에서 죽었을 때]]
 - [[에이전트-스킬/adk-pause-parallel-tool-results|ADK: 한 도구가 입력을 기다릴 때 병렬 호출의 결과는 남는가]]
 - [[에이전트-스킬/pydantic-tool-withdrawal-replay|Pydantic AI: 도구가 사라졌을 때 모델 통지와 실행 거절]]
